@@ -56,7 +56,7 @@ If needed, you can write in the Goal box to change the description later, withou
 
 ![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/SMART%20Goals/Change-Colour.png)
 
-Share a single Goal description through your desktop default email client:
+Share a single Goal description through your desktop default email client and edit the pre-filled email with additional text:
 
 ![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/SMART%20Goals/Goal-Email.png)
 
