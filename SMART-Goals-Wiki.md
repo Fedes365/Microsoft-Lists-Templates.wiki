@@ -1,4 +1,4 @@
-# Working SMART with SMART Goals template in Microsoft Lists
+# Working SMART with a SMART Goals template in Microsoft Lists
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/SMART%20Goals/SMART-Header.png)
 
@@ -64,7 +64,7 @@ Share a single Goal description through your desktop default email client and ed
 
 ![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/SMART%20Goals/Goal-Email.png)
 
-Delete the content of a single Goal description with **just one click**. When you perform this action, the color will turn back to grey and the default text will appear again to help insert a description:
+Delete the content of a single Goal description with **just one click**. When you perform this action, the color will turn back to grey and the default text will appear again to help you insert a description:
 
 ![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/SMART%20Goals/Delete-Description.png)
 
