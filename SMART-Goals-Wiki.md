@@ -39,9 +39,7 @@
 
 **7)** Here is your SMART Goals Template! 😀
 
-**8)** **Optional step**: edit the form, so that only two columns are displayed when you add a new Goal (item), as shown in the image below:
-
-![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/SMART%20Goals/New-Item.png)
+<br>
 
 ## KEY FEATURES
 
