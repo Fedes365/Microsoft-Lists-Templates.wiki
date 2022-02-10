@@ -80,6 +80,8 @@ This template has been built in English. If you want to use a different language
 | Site columns                        | /_layouts/15/mngfield.aspx                                                              | QuadColumn                  | Web Designer Galleries         |
 | Site content types                  | /_layouts/15/mngctype.aspx?RedirectToModernExperience=true                              | Picture                     | Web Designer Galleries         |
 
+<br>
+
 **3) New Gallery view creation**: create a new List view and provide a custom name. For example: "Settings View"
 
 **4) Grouping**: go to the advanced list settings (gear icon on the top-right corner), scroll down to the Views Section, click on the gallery view created in the previous step and group the items by the SETTINGS_GROUP column:
