@@ -88,5 +88,5 @@ This template has been built in English. If you want to use a different language
 
 **6) List View Formatting**: format your custom view by pasting the JSON code into the view formatting box (Advanced formatting mode):
 
-<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Site%20Settings%20UI/Paste-JSON.png" width="441px" height="495px">
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Site%20Settings%20UI/Paste-JSON.png" width="517px" height="674px">
 
