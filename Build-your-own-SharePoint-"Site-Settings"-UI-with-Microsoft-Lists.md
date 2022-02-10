@@ -99,4 +99,4 @@ This template has been built in English. If you want to use a different language
 
 ## ICONS
 
-If you don't like the icons currently used, you can change them by switching to the standard list view. The [Fluent UI Icon Search](https://www.flicon.io/) engine could help you find your preferred icons!
+If you don't like the icons currently used in this template, you can change them by switching to the standard list view. The [Fluent UI Icon Search](https://www.flicon.io/) engine could help you find your preferred icons!
