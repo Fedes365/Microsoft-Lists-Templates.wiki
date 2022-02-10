@@ -15,11 +15,7 @@ This template has been built in English. If you want to use a different language
 | **SETTINGS_GROUP**     | Single line of text                |
 
 
-**2) Grouping**: group the items by the SETTINGS_GROUP column:
-
-![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/Custom%20Site%20Settings%20UI/Grouping-List.png)
-
-**3) Table data**: copy the the data table below and paste it into your List by using the quick edit/ grid mode feature:
+**2) Table data**: copy the the data table below and paste it into your List by using the quick edit/ grid mode feature:
 
 | **Title**                           | SETTINGS_LINK                                                                           | ICON                        | SETTINGS_GROUP                 |
 |-------------------------------------|-----------------------------------------------------------------------------------------|-----------------------------|--------------------------------|
@@ -83,7 +79,11 @@ This template has been built in English. If you want to use a different language
 | Site columns                        | /_layouts/15/mngfield.aspx                                                              | QuadColumn                  | Web Designer Galleries         |
 | Site content types                  | /_layouts/15/mngctype.aspx?RedirectToModernExperience=true                              | Picture                     | Web Designer Galleries         |
 
-**4) New Gallery view creation**: create a new List view and provide a custom name. For example: "Settings View"
+**3) New Gallery view creation**: create a new List view and provide a custom name. For example: "Settings View"
+
+**4) Grouping**: group the items by the SETTINGS_GROUP column:
+
+![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/Custom%20Site%20Settings%20UI/Grouping-List.png)
 
 **5) JSON code**: copy the JSON code available [here](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Site%20Settings%20UI/Settings-View)
 
