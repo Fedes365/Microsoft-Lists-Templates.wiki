@@ -1,7 +1,12 @@
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Site%20Settings%20UI/Settings-Header.gif)
 
+## DISCLAIMER
+This template has been built in English. If you want to use a different language for your custom settings page, you would have to translate the **Title** and **SETTINGS_GROUP** data values. Furthermore, you would have to translate all the columns headers and change their reference in the JSON code.
+
+**Example:** [$SETTINGS_LINK] ---> _translation_ ---> [$YOUR_LANGUAGE_COLUMN_INTERNAL_NAME]
+
 ## How to:
-**1) New List creation**: Create a new List from scratch and add the following columns:
+**1) New List creation**: create a new List from scratch and add the following columns:
 | **COLUMN NAME** | **COLUMN TYPE** |
 |:-----------------|-----------------|
 | **Title**           | It's the default Title column                |
@@ -9,13 +14,13 @@
 | **ICON**           | Single line of text                |
 | **SETTINGS_GROUP**     | Single line of text                |
 
-**2) New List view creation**: Create a new List view and provide a custom name. For example: "Settings View"
+**2) New List view creation**: create a new List view and provide a custom name. For example: "Settings View"
 
-**3) Grouping**: Group the items by the SETTINGS_GROUP column:
+**3) Grouping**: group the items by the SETTINGS_GROUP column:
 
 ![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/Custom%20Site%20Settings%20UI/Grouping-List.png)
 
-**4) Table data**: Copy the the data table below and paste it into your List by using the quick edit/ grid mode feature:
+**4) Table data**: copy the the data table below and paste it into your List by using the quick edit/ grid mode feature:
 
 | **Title**                           | SETTINGS_LINK                                                                           | ICON                        | SETTINGS_GROUP                 |
 |-------------------------------------|-----------------------------------------------------------------------------------------|-----------------------------|--------------------------------|
@@ -79,7 +84,9 @@
 | Site columns                        | /_layouts/15/mngfield.aspx                                                              | QuadColumn                  | Web Designer Galleries         |
 | Site content types                  | /_layouts/15/mngctype.aspx?RedirectToModernExperience=true                              | Picture                     | Web Designer Galleries         |
 
-**5) JSON code**: Copy the JSON code available here
+**5) JSON code**: copy the JSON code available [here](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Site%20Settings%20UI/Settings-View)
 
-**6) List View Formatting**: Format your custom view by pasting the JSON code into the view formatting box (Advanced formatting mode):
+**6) List View Formatting**: format your custom view by pasting the JSON code into the view formatting box (Advanced formatting mode):
+
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Site%20Settings%20UI/Paste-JSON.png" width="441px" height="495px">
 
