@@ -14,6 +14,7 @@ This template has been built in English. If you want to use a different language
 | **ICON**           | Single line of text                |
 | **SETTINGS_GROUP**     | Single line of text                |
 
+
 **2) Grouping**: group the items by the SETTINGS_GROUP column:
 
 ![](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/Custom%20Site%20Settings%20UI/Grouping-List.png)
