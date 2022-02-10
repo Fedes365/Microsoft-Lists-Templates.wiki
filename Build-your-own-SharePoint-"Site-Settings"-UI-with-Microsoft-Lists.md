@@ -94,3 +94,5 @@ This template has been built in English. If you want to use a different language
 
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Site%20Settings%20UI/Paste-JSON.png" width="517px" height="674px">
 
+
+**ICONS**: if you don't like the icons currently used, you can change them by switching to the standard list view. The [Fluent UI Icon Search](https://www.flicon.io/) engine could help you find your preferred icons!
