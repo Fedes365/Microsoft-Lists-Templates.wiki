@@ -82,7 +82,7 @@ This template has been built in English. If you want to use a different language
 
 <br>
 
-**3) New Gallery view creation**: create a new List view and provide a custom name. For example: "Settings View"
+**3) New Gallery view creation**: create a new Gallery view and provide a custom name. For example: "Settings View"
 
 **4) Grouping**: go to the advanced list settings (gear icon on the top-right corner), scroll down to the Views Section, click on the gallery view created in the previous step and group the items by the SETTINGS_GROUP column:
 
