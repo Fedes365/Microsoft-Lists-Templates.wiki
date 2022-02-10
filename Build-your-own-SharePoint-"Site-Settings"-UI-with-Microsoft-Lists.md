@@ -1,7 +1,7 @@
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Site%20Settings%20UI/Settings-Header.gif)
 
 ## DISCLAIMER
-This template has been built in English. If you want to use a different language for your custom "settings page", you would have to translate the **Title** and **SETTINGS_GROUP** data values (see table below). Furthermore, you would have to translate all the custom columns headers and change their reference in the JSON code. The Title column header and its JSON internal name - [$Title] - should be excluded from this translation process, given that is a standard field.
+This template has been built in English. If you want to use a different language for your custom "settings page", you would have to translate the **Title** and **SETTINGS_GROUP** data values (see table below). Furthermore, you would have to translate all the custom columns headers and change their reference in the JSON code. The Title column header and its JSON internal name - [$Title] - should be excluded from this translation process, given that it's a standard field.
 
 **Example:** [$SETTINGS_LINK] ---> _translation_ ---> [$YOUR_LANGUAGE_COLUMN_INTERNAL_NAME]
 
