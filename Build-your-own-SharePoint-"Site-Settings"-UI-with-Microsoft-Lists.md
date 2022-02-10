@@ -15,6 +15,7 @@ This template has been built in English. If you want to use a different language
 | **SETTINGS_GROUP**     | Single line of text                |
 
 
+
 **2) Table data**: copy the the data table below and paste it into your List by using the quick edit/ grid mode feature:
 
 | **Title**                           | SETTINGS_LINK                                                                           | ICON                        | SETTINGS_GROUP                 |
