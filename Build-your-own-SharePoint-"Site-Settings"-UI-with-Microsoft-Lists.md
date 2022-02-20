@@ -16,7 +16,7 @@ This template has been built in English. If you want to use a different language
 
 <br>
 
-**2) Table data**: copy the data table below (excluding the column headers) and paste it into your List by using the quick edit/ grid mode feature:
+**2) Table data**: the first item must be added manually. After that, you can copy the data table below (excluding the column headers) and paste it into your List by using the quick edit/ grid mode feature:
 
 | **Title**                           | SETTINGS_LINK                                                                           | ICON                        | SETTINGS_GROUP                 |
 |-------------------------------------|-----------------------------------------------------------------------------------------|-----------------------------|--------------------------------|
