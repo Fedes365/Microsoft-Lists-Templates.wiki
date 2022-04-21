@@ -20,7 +20,11 @@ Here is are responsive example of filepreview in a document library with **@thum
 
 ## What if we use it in a list created with Microsoft Lists?
 
-If **@thumbnail.<Size>** attribute value is replaced with a file/digital content link, then Microsoft Lists shows it as an iframe. Not all file and digital content are supported. Furthermore, it's important to use the correct links to make Microsoft Lists get and display a content inside an iframe. Here are some tested examples, with their respective link structure and visual result:
+If **@thumbnail.<Size>** attribute value is replaced with a file/digital content link, then Microsoft Lists shows it as an iframe. Not all file and digital content are supported. Furthermore, it's important to use the correct links to make Microsoft Lists get and display a content inside an iframe. Here are some tested examples, with their respective link structure and visual result.
+
+**⚠️Important**: all the files must be stored in a SharePoint team/communication site document library (NO OneDrive for Business).
+<br>
+<br>
 
 ## Excel tables
 1) Open your file in Word Online
