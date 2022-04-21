@@ -2,7 +2,7 @@
 
 According to Microsoft Docs:
 
-_Use the special elmType **filepreview** in conjunction with the src attribute set to **@thumbnail.<Size>** to view thumbnails for files in your document libary. If the thumbnail loads successfully, a small brand type icon is visible on the bottom left. If the thumbanil fails to load (or if the file type doesn't support thumbnails), a file type icon is shown instead._
+_Use the special elmType **filepreview** in conjunction with the src attribute set to **@thumbnail.< Size >** to view thumbnails for files in your document libary. If the thumbnail loads successfully, a small brand type icon is visible on the bottom left. If the thumbanil fails to load (or if the file type doesn't support thumbnails), a file type icon is shown instead. Generally speaking, filepreview has the following JSON structure:_
 
 **_"elmType": "filepreview",_**
 **_<br>_**
@@ -12,7 +12,7 @@ _Use the special elmType **filepreview** in conjunction with the src attribute s
 **_<br>_**
 **_}_**
 
-Here is are responsive example of filepreview in a document library with **@thumbnail.large** setup:
+Here is a responsive example of filepreview in a document library with **@thumbnail.large** setup:
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/FilePreview.gif)
 <br>
@@ -20,7 +20,7 @@ Here is are responsive example of filepreview in a document library with **@thum
 
 ## What if we use it in a list created with Microsoft Lists?
 
-If **@thumbnail.<Size>** attribute value is replaced with a file/digital content link, then Microsoft Lists will display it as an iframe. Not all file and digital content are supported. Furthermore, as illustrated below, it's important to use a specific link to make Microsoft Lists get and display a content inside an iframe. Here are some examples I tested, with their respective link structure and visual result.
+If **@thumbnail.< Size >** attribute value is replaced with a file/digital content link, Microsoft Lists will display it as an **iframe**. Not all files and digital contents are supported. Furthermore, as illustrated below, it's important to use a specific link to make Microsoft Lists get and display a content inside an iframe. In this tutorial you'll find some examples I tested, with their respective link structure and visual result. Please, bear in mind this is an **experimental** usage of Microsoft Lists, given that it's not documented in Microsoft Docs yet.
 
 The following examples are based on JSON column formatting. You can test them with a _ready to use_ JSON code available [here](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/JSON-Column-Preview).
 
@@ -150,3 +150,5 @@ Here is the visual result in a 600px width and 400px height column:
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/Map.gif)
 <br>
 <br>
+
+## ... other examples will be added. Stay tuned.
