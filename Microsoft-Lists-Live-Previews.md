@@ -15,4 +15,6 @@ _Use the special elmType **filepreview** in conjunction with the src attribute s
 
 Here is are responsive example of filepreview in a document library with **@thumbnail.large** setup:
 
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/FilePreview.gif)
+
 
