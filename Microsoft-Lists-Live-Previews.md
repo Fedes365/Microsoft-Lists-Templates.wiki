@@ -15,28 +15,96 @@ _Use the special elmType **filepreview** in conjunction with the src attribute s
 Here is are responsive example of filepreview in a document library with **@thumbnail.large** setup:
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/FilePreview.gif)
+<br>
+<br>
 
 ## What if we use it in a list created with Microsoft Lists?
 
 If **@thumbnail.<Size>** attribute value is replaced with a file/digital content link, then Microsoft Lists shows it as an iframe. Not all file and digital content are supported. Furthermore, it's important to use the correct links to make Microsoft Lists get and display a content inside an iframe. Here are some tested examples, with their respective link structure and visual result:
 
 ## Excel tables
-1) Open your file in Excel Online
-2) Click on File tab
-3) Click on Share option (left pane)
-4) Select Embed option
-5) Copy the code provided in the embed box and paste it on Notepad (or any other app you use to take notes).
-6) Copy just what's after the src="**copy what's inside here**" and paste it into the Microsoft Lists JSON. It should look like this:
+1) Open your file in Word Online
+2) In the address bar of your browser, replace the **action** URL parameter with **embedview** as shown below
+3) Copy the link from the address bar and paste it into the Microsoft Lists JSON
+4) If you want to get rid of the table header, just add this parameter at the end of your link: **&wdHideHeaders=True**
 
-**_"elmType": "filepreview",_**
-**_<br>_**
-**_"attributes": {_**
-**_<br>_**
-**_"src": "https://contoso.sharepoint.com/sites/sitename/_layouts/15/Doc.aspx?sourcedoc={7fe25400-f0ad-4b12-ae57-6298b40df62a}&action=embedview&wdAllowInteractivity=False&wdHideHeaders=True&wdInConfigurator=True"_**
-**_<br>_**
-**_}_**
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/Excel-Link.png)
 
 Here is the visual result in a column with 600px width and 400px height:
+<br>
+<br>
 
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/Excel.png" width="600px" height="530px">
+<br>
+<br>
 
+## Word documents
+1) Open your file in Word Online
+2) In the address bar of your browser, replace the **action** URL parameter with **embedview** as shown below
+3) Copy the link from the address bar and paste it into the Microsoft Lists JSON
+
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/Word-Link.png)
+
+Here is the visual result in a column with 600px width and 400px height:
+<br>
+<br>
+
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/Word.png" width="600px" height="530px">
+<br>
+<br>
+
+## PowerPoint presentations
+1) Open your file in PowerPoint Online
+2) In the address bar of your browser, replace the **action** URL parameter with **interactivepreview** as shown below
+3) Copy the link from the address bar and paste it into the Microsoft Lists JSON
+
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/PowerPoint-Link.png)
+
+Here is the visual result in a column with 600px width and 400px height:
+<br>
+<br>
+
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/PowerPoint.png" width="600px" height="530px">
+<br>
+<br>
+
+## Visio diagrams
+1) Open your file in Visio Online
+2) In the address bar of your browser, replace the **action** URL parameter with **embedview** as shown below
+3) Copy the link from the address bar and paste it into the Microsoft Lists JSON
+
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/Visio-Link.png)
+
+Here is the visual result in a column with 600px width and 400px height:
+<br>
+<br>
+
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/Visio.png" width="600px" height="530px">
+<br>
+<br>
+
+## PDF documents
+When it comes to PDFs, I found out two different ways to display them: you can use the direct link or the Office viewer link.
+
+###  Direct link method
+In this case, you can get the SharePoint file path by opening the information pane, as explained [here](https://support.microsoft.com/en-us/office/file-activity-in-a-document-library-6105ecda-1dd0-4f6f-9542-102bf5c0ffe0). Once you copy the file path, you can paste it into the Microsoft Lists JSON.
+
+Here is the visual result in a column with 600px width and 400px height:
+<br>
+<br>
+
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/PDF-Direct.png" width="600px" height="530px">
+<br>
+<br>
+
+### Office link method
+
+Alternatively, you can use the Office link viewer by copying the URL from address bar and pasting it into the Microsoft Lists JSON.
+
+Here is the visual result in a column with 600px width and 400px height:
+<br>
+<br>
+
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/PDF-Office.png" width="600px" height="530px">
+<br>
+<br>
