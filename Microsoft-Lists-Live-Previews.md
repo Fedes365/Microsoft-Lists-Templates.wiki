@@ -151,4 +151,4 @@ Here is the visual result in a 600px width and 400px height column:
 <br>
 <br>
 
-## ... other examples will be added. Stay tuned.
+## ... other examples will be added soon. Stay tuned.
