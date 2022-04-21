@@ -22,7 +22,7 @@ Here is a responsive example of filepreview in a document library with **@thumbn
 
 If **@thumbnail.< Size >** attribute value is replaced with a file/digital content link, Microsoft Lists will display it as an **iframe**. Not all files and digital contents are supported. Furthermore, as illustrated below, it's important to use a specific link to make Microsoft Lists get and display a content inside an iframe. In this tutorial you'll find some examples I tested, with their respective link structure and visual result. Please, bear in mind this is an **experimental** usage of Microsoft Lists, given that it's not documented in Microsoft Docs yet.
 
-The following examples are based on JSON column formatting. You can test them with a _ready to use_ JSON code available [here](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/JSON-Column-Preview).
+The following examples are based on JSON column formatting. You can test them with a _ready to use_ JSON code available [here](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/JSON-Column-Preview).
 
 **⚠️Important**: all the files must be stored in a SharePoint team/communication site document library (NO OneDrive for Business).
 <br>
