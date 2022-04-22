@@ -2,7 +2,7 @@
 
 According to [Microsoft Docs](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#filepreview):
 
-_Use the special elmType **filepreview** in conjunction with the src attribute set to **@thumbnail.< Size >** to view thumbnails for files in your document libary. If the thumbnail loads successfully, a small brand type icon is visible on the bottom left. If the thumbanil fails to load (or if the file type doesn't support thumbnails), a file type icon is shown instead. Generally speaking, filepreview has the following JSON structure:_
+_Use the special elmType **filepreview** in conjunction with the src attribute set to **@thumbnail.< Size >** to view thumbnails for files in your document library. If the thumbnail loads successfully, a small brand type icon is visible on the bottom left. If the thumbanil fails to load (or if the file type doesn't support thumbnails), a file type icon is shown instead. Generally speaking, filepreview has the following JSON structure:_
 
 **_"elmType": "filepreview",_**
 **_<br>_**
