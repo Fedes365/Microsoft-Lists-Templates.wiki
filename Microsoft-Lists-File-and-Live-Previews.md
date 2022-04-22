@@ -31,7 +31,7 @@ The following examples are based on JSON column formatting. You can test them wi
 ## Excel tables
 1) Open your file in Excel Online
 2) In the address bar of your browser, replace the **action** URL parameter with **embedview** as shown below
-3) Copy the link from the address bar and paste it into Microsoft Lists JSON
+3) Copy the link from the address bar and paste it into your Microsoft Lists JSON
 4) If you want to get rid of the table header, just add this parameter at the end of your link: **&wdHideHeaders=True**
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/Excel-Link.png)
@@ -49,7 +49,7 @@ Here is the visual result in a 600px width and 400px height column:
 ## Word documents
 1) Open your file in Word Online
 2) In the address bar of your browser, replace the **action** URL parameter with **embedview** as shown below
-3) Copy the link from the address bar and paste it into Microsoft Lists JSON
+3) Copy the link from the address bar and paste it into your Microsoft Lists JSON
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/Word-Link.png)
 
@@ -66,7 +66,7 @@ Here is the visual result in a 600px width and 400px height column:
 ## PowerPoint presentations
 1) Open your file in PowerPoint Online
 2) In the address bar of your browser, replace the **action** URL parameter with **interactivepreview** as shown below
-3) Copy the link from the address bar and paste it into Microsoft Lists JSON
+3) Copy the link from the address bar and paste it into your Microsoft Lists JSON
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/PowerPoint-Link.png)
 
@@ -83,7 +83,7 @@ Here is the visual result in a 600px width and 400px height column:
 ## Visio diagrams
 1) Open your file in Visio Online
 2) In the address bar of your browser, replace the **action** URL parameter with **embedview** as shown below
-3) Copy the link from the address bar and paste it into Microsoft Lists JSON
+3) Copy the link from the address bar and paste it into your Microsoft Lists JSON
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/Visio-Link.png)
 
@@ -101,7 +101,7 @@ Here is the visual result in a 600px width and 400px height column:
 When it comes to PDFs, I found out two different ways to display them: you can use the direct link or the Office viewer link.
 
 ###  Direct link method
-In this case, you can get the SharePoint file path by opening the information pane, as explained [here](https://support.microsoft.com/en-us/office/file-activity-in-a-document-library-6105ecda-1dd0-4f6f-9542-102bf5c0ffe0). Once you copied the file path, you can paste it into Microsoft Lists JSON.
+In this case, you can get the SharePoint file path by opening the information pane, as explained [here](https://support.microsoft.com/en-us/office/file-activity-in-a-document-library-6105ecda-1dd0-4f6f-9542-102bf5c0ffe0). Once you copied the file path, you can paste it into your Microsoft Lists JSON.
 
 Here is the visual result in a 600px width and 400px height column:
 <br>
@@ -112,7 +112,7 @@ Here is the visual result in a 600px width and 400px height column:
 <br>
 
 ### Office link method
-Alternatively, you can use the Office link viewer by copying the URL from address bar and pasting it into Microsoft Lists JSON.
+Alternatively, you can use the Office link viewer by copying the URL from address bar and pasting it into your Microsoft Lists JSON.
 
 Here is the visual result in a 600px width and 400px height column:
 <br>
@@ -130,7 +130,7 @@ We have to make a little change to a YouTube link:
 
 **From** https://www.youtube.com/watch?v=eUa7AOX0_EQ **---> to** https://www.youtube.com/embed/eUa7AOX0_EQ
 
-Paste it into the Microsoft Lists JSON. Here is the visual result in a column with 600px width and 400px height:
+Paste it into your Microsoft Lists JSON. Here is the visual result in a column with 600px width and 400px height:
 <br>
 <br>
 
@@ -141,7 +141,7 @@ Paste it into the Microsoft Lists JSON. Here is the visual result in a column wi
 ***
 
 ### Bing maps and Google maps
-To display an interactive map iframe, get the embedding link provided by Bing Maps or Google Maps and paste it into Microsoft Lists JSON.
+To display an interactive map iframe, get the embedding link provided by Bing Maps or Google Maps and paste it into your Microsoft Lists JSON.
 
 Here is the visual result in a 600px width and 400px height column:
 <br>
