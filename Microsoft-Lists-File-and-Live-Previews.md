@@ -141,7 +141,7 @@ Paste it into the Microsoft Lists JSON. Here is the visual result in a column wi
 ***
 
 ### Bing maps and Google maps
-To display an interactive map iframe, get the embedding link provided by Bing or Google and paste it into Microsoft Lists JSON.
+To display an interactive map iframe, get the embedding link provided by Bing Maps or Google Maps and paste it into Microsoft Lists JSON.
 
 Here is the visual result in a 600px width and 400px height column:
 <br>
