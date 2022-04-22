@@ -24,7 +24,7 @@ If **@thumbnail.< Size >** attribute value is replaced with a file/digital conte
 
 The following examples are based on JSON column formatting. You can test them with a _ready to use_ JSON code available [here](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/JSON-Column-Preview).
 
-**⚠️Important**: all the files must be stored in a SharePoint team/communication site document library (NO OneDrive for Business).
+**⚠️Important**: all files must be stored in a SharePoint team/communication site document library (NO OneDrive for Business).
 <br>
 <br>
 
