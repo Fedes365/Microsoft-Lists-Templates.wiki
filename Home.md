@@ -3,3 +3,5 @@
 ### Select a tutorial from the right pane to read more about Microsoft Lists JSON formatting!
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Front-Wiki.png" width="80%" height="80%">
+<br>
+Image credits: https://www.freepik.com/pch-vector
