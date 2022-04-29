@@ -12,7 +12,7 @@ _Use the special elmType **filepreview** in conjunction with the src attribute s
 **_<br>_**
 **_}_**
 
-Here is a responsive example of filepreview in a document library with **@thumbnail.large** setup:
+Here's a responsive example of filepreview in a document library with **@thumbnail.large** setup:
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/FilePreview.gif)
 <br>
@@ -36,7 +36,7 @@ The following examples are based on JSON column formatting. You can test them wi
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/Excel-Link.png)
 
-Here is the visual result in a 600px width and 400px height column:
+Here's the visual result in a 600px width and 400px height column:
 <br>
 <br>
 
@@ -53,7 +53,7 @@ Here is the visual result in a 600px width and 400px height column:
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/Word-Link.png)
 
-Here is the visual result in a 600px width and 400px height column:
+Here's the visual result in a 600px width and 400px height column:
 <br>
 <br>
 
@@ -70,7 +70,7 @@ Here is the visual result in a 600px width and 400px height column:
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/PowerPoint-Link.png)
 
-Here is the visual result in a 600px width and 400px height column:
+Here's the visual result in a 600px width and 400px height column:
 <br>
 <br>
 
@@ -87,7 +87,7 @@ Here is the visual result in a 600px width and 400px height column:
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/Visio-Link.png)
 
-Here is the visual result in a 600px width and 400px height column:
+Here's the visual result in a 600px width and 400px height column:
 <br>
 <br>
 
@@ -103,7 +103,7 @@ When it comes to PDFs, I found out two different ways to display them: you can u
 ###  Direct link method
 In this case, you can get the SharePoint file path by opening the information pane, as explained [here](https://support.microsoft.com/en-us/office/file-activity-in-a-document-library-6105ecda-1dd0-4f6f-9542-102bf5c0ffe0). Once you copied the file path, you can paste it into your Microsoft Lists JSON.
 
-Here is the visual result in a 600px width and 400px height column:
+Here's the visual result in a 600px width and 400px height column:
 <br>
 <br>
 
@@ -114,7 +114,7 @@ Here is the visual result in a 600px width and 400px height column:
 ### Office link method
 Alternatively, you can use the Office link viewer by copying the URL from address bar and pasting it into your Microsoft Lists JSON.
 
-Here is the visual result in a 600px width and 400px height column:
+Here's the visual result in a 600px width and 400px height column:
 <br>
 <br>
 
@@ -126,11 +126,11 @@ Here is the visual result in a 600px width and 400px height column:
 
 ### YouTube videos
 You can embed a YouTube video too!<br>
-We have to make a little change to a YouTube link:
+A little change is needed to make a YouTube link work:
 
 **From** https://www.youtube.com/watch?v=eUa7AOX0_EQ **---> to** https://www.youtube.com/embed/eUa7AOX0_EQ
 
-Paste it into your Microsoft Lists JSON. Here is the visual result in a column with 600px width and 400px height:
+Paste it into your Microsoft Lists JSON. Here's the visual result in a column with 600px width and 400px height:
 <br>
 <br>
 
@@ -143,7 +143,7 @@ Paste it into your Microsoft Lists JSON. Here is the visual result in a column w
 ### Bing maps and Google maps
 To display an interactive map iframe, get the embedding link provided by Bing Maps or Google Maps and paste it into your Microsoft Lists JSON.
 
-Here is the visual result in a 600px width and 400px height column:
+Here's the visual result in a 600px width and 400px height column:
 <br>
 <br>
 
