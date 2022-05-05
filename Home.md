@@ -4,7 +4,3 @@
 <p align="center">
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Front-Wiki.png" width="80%" height="80%">
 </p>
-
-<p align="left">
-Image credits: <a href="https://www.freepik.com/pch-vector"> https://www.freepik.com/pch-vector</a>
-</p>
