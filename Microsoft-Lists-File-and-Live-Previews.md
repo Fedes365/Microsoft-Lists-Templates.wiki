@@ -28,7 +28,7 @@ The following examples are based on JSON column formatting. You can test them wi
 <br>
 <br>
 
-## Excel tables
+## EXCEL TABLES
 1) Open your file in Excel Online
 2) In the address bar of your browser, replace the **action** URL parameter with **embedview** as shown below
 3) Copy the link from the address bar and paste it into your Microsoft Lists JSON
@@ -46,7 +46,7 @@ Here's the visual result in a 600px width and 400px height column:
 
 ***
 
-## Word documents
+## WORD DOCUMENTS
 1) Open your file in Word Online
 2) In the address bar of your browser, replace the **action** URL parameter with **embedview** as shown below
 3) Copy the link from the address bar and paste it into your Microsoft Lists JSON
@@ -63,7 +63,7 @@ Here's the visual result in a 600px width and 400px height column:
 
 ***
 
-## PowerPoint presentations
+## POWERPOINT PRESENTATIONS
 1) Open your file in PowerPoint Online
 2) In the address bar of your browser, replace the **action** URL parameter with **interactivepreview** as shown below
 3) Copy the link from the address bar and paste it into your Microsoft Lists JSON
@@ -80,7 +80,7 @@ Here's the visual result in a 600px width and 400px height column:
 
 ***
 
-## Visio diagrams
+## VISIO DIAGRAMS
 1) Open your file in Visio Online
 2) In the address bar of your browser, replace the **action** URL parameter with **embedview** as shown below
 3) Copy the link from the address bar and paste it into your Microsoft Lists JSON
@@ -97,7 +97,7 @@ Here's the visual result in a 600px width and 400px height column:
 
 ***
 
-## PDF documents
+## PDF DOCUMENTS
 When it comes to PDFs, I found out two different ways to display them: you can use the direct link or the Office viewer link.
 
 ###  Direct link method
@@ -124,7 +124,7 @@ Here's the visual result in a 600px width and 400px height column:
 
 ***
 
-### YouTube videos
+### YOUTUBE VIDEOS
 You can embed a YouTube video too!<br>
 A little change is needed to make a YouTube link work:
 
@@ -140,7 +140,7 @@ Paste it into your Microsoft Lists JSON. Here's the visual result in a column wi
 
 ***
 
-### Bing maps and Google maps
+### BING MAPS AND GOOGLE MAPS
 To display an interactive map iframe, get the embedding link provided by Bing Maps or Google Maps and paste it into your Microsoft Lists JSON.
 
 Here's the visual result in a 600px width and 400px height column:
@@ -148,6 +148,48 @@ Here's the visual result in a 600px width and 400px height column:
 <br>
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/Map.gif)
+<br>
+<br>
+
+***
+
+### MICROSOFT FORMS
+If you want to display a Microsoft Forms module or quiz, here is the good news: no need of special links or tricks! Just copy your sharing link and paste it into your Microsoft Lists JSON to get a responsive iframe.<br>
+
+Here's the visual result in a column with 600px width and 400px height:
+<br>
+<br>
+
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/Forms.gif">
+<br>
+<br>
+
+***
+
+### MP4 VIDEOS
+When it comes to Mp4 videos, I found out two different ways to display them: you can use the direct link or the Office viewer link.
+
+###  Direct link method
+In this case, you can get the SharePoint file path by opening the information pane, as explained [here](https://support.microsoft.com/en-us/office/file-activity-in-a-document-library-6105ecda-1dd0-4f6f-9542-102bf5c0ffe0). Once you copied the file path, you can paste it into your Microsoft Lists JSON.
+
+Here's the visual result in a 600px width and 400px height column:
+<br>
+<br>
+
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/MP4-Direct.gif">
+<br>
+<br>
+
+### Office link method
+Alternatively, you can use the Office link viewer by copying the URL from address bar and pasting it into your Microsoft Lists JSON. In this case, the iframe will display also the Office command bar above.
+
+Here's the visual result in a 600px width and 400px height column:
+<br>
+<br>
+
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Live-Preview/MP4-Office.gif">
+
+⚠️ **WARNING:** videos displayed through iframes will autoplay all together, overriding any browser settings. If you are going to display multiple video iframes in a list, create a filtered view for each one or display them on [custom hovercards](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-advanced#custom-cards-on-hover)
 <br>
 <br>
 
