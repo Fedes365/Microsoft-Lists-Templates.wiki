@@ -49,7 +49,7 @@ As you can see above, if you use the filter to retrieve the record of video numb
 
 **9)** You may notice that all videos are now playing at the same time... **DON'T PANIC**. This is normal due to the autoplay behaviour of videos stored in SharePoint. To solve this issue, filter the first record used as course overview (the one with a cover displayed in its iframe as described in my Excel file), save it as new view with "Course Overview" name (or any other you want). Set this view as default one.
 
-<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Elearning-Platform/Save-View-As.png" width="30%" height="30%">
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Elearning-Platform/Save-View.png" width="30%" height="30%">
 
 
 
