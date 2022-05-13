@@ -51,6 +51,8 @@ As you can see above, if you use the filter to retrieve the record of video numb
 
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Elearning-Platform/Save-View.png" width="30%" height="30%">
 
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Elearning-Platform/Introduction-View-Name.png" width="30%" height="30%">
+
 
 
 
