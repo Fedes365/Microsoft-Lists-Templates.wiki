@@ -6,7 +6,9 @@ This template has been tested with a 1920x1080 screen resolution.
 
 ## How to:
 
-**1)** Upload your mp4 videos to a folder of a SharePoint document library and take note of their respective direct link (or path), as explained [here](https://support.microsoft.com/en-us/office/file-activity-in-a-document-library-6105ecda-1dd0-4f6f-9542-102bf5c0ffe0).
+**1)** Upload your mp4 videos to a folder of a SharePoint document library and take note of their respective direct link (or path), as shown in the image below:
+
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Elearning-Platform/Direct-Link.png" width="40%" height="40%">
 
 <br>
 
