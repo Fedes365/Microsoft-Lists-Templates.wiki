@@ -1,7 +1,7 @@
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Elearning-Platform/Elearning-DEMO.gif)
 
 ## ABOUT THIS SOLUTION
-This tutorial will guide you to the creation of a basic elearning solution. The JSON code is based on a simple process: users watch **8 training videos** and take a final quiz made with Microsoft Forms. The mp4 videos must be stored in a SharePoint document library (NO OneDrive for Business). Therefore, to make everything work, users expected to watch those videos should have at least **reading access** to the library or folder where videos are stored.
+This tutorial will guide you to the creation of a basic elearning solution. The JSON code is based on a simple process: users watch **8 training videos** and take a final quiz made with Microsoft Forms. The mp4 videos must be stored in a SharePoint document library (NO OneDrive for Business). Therefore, to make everything work, users expected to watch those videos should have at least **reading access** to the library or folder where they are stored.
 This template has been tested with a 1920x1080 screen resolution.
 
 ## How to:
