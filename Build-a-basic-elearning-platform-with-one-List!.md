@@ -46,7 +46,7 @@ Open another browser tab with the same view URL.
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Elearning-Platform/Paste-Filtered-URL.gif)
 
-As you can see above, if you use the filter to retrieve the record of video number 1, then you have to paste the URL it into its corresponding column named "_FILTERED-URL-VIDEO-1_". Repeat this copy-paste operation for each video.
+As you can see above, if you use the filter to retrieve the record of video number 1, then you have to paste the URL into its corresponding column named "_FILTERED-URL-VIDEO-1_". Repeat this copy-paste operation for each video.
 
 <br>
 <br>
