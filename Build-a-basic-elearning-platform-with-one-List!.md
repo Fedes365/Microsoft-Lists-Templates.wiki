@@ -40,7 +40,7 @@ Open another browser tab with the same view URL.
 <br>
 <br>
 
-**6)** At this point you have 2 browser tabs with the same view URL (ending with "_All%20Videos.aspx_" or any other name). Use one browser tab **filter by Title**. Copy the corresponding filtered URL and paste it into the other tab with the list view opened in grid mode. You have to paste the filtered URL into the corresponding column, by repeating it for each record (see the following images below):
+**6)** At this point you have 2 browser tabs with the same view URL (ending with "_All%20Videos.aspx_" or any other name). Use one browser tab to **filter by Title**. Copy the corresponding filtered URL and paste it into the other tab with the list view opened in grid mode. You have to paste the filtered URL into the corresponding column, by repeating it for each record (see the following images below):
 
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Elearning-Platform/Copy-Filtered-URL.png" width="80%" height="80%">
 
