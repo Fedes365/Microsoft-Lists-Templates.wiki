@@ -72,7 +72,7 @@ As you can see above, if you use the filter to retrieve the record of video numb
 <br>
 <br>
 
-**CONCLUSION:** users will always open the "_Course Overview_" list view because it has been set as default view. This introductory view displays a course cover inside an iframe and is required to avoid simultaneous autoplay of all videos. Users can move across videos by selecting them from the right pane that works as a playlist. Thanks to Microsoft Lists iframes, it's possible to use this app to deliver many digital contents... including mp4 videos.
+**CONCLUSION:** users will always open the "_Course Overview_" list view because it has been set as default view. This introductory view displays a course cover inside an iframe and it's required to avoid simultaneous autoplay of all videos. Users can move across videos by selecting them from the right pane that works as a playlist. Thanks to iframes, it's possible to use Microsoft Lists to deliver many digital contents... including mp4 videos.
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Elearning-Platform/Elearning-DEMO.gif)
 
