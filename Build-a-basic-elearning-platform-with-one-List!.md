@@ -31,16 +31,18 @@ Each row is a record of Microsoft Lists that includes the information of the oth
 <br>
 <br>
 
-**5)** Create a new gallery view that will display all the records and give it a name, for example "All videos". Set it temporarily as default view and refresh the page so that it ends with "_All%20Videos.aspx_" (or any other name you choosed). Now this is a default view and it will be let you the filtered URLs for each video in your playlist.
+**5)** Create a new gallery view that will display all the records and give it a name, for example "All videos". Set it temporarily as default view and refresh the page so that it ends with "_All%20Videos.aspx_" (or any other name you choosed).
 
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Elearning-Platform/View-Creation.png" width="60%" height="60%">
 
-Open another browser tab with the same view URL.
+<br>
+<br>
+Open another browser tab with the same default view URL.
 
 <br>
 <br>
 
-**6)** At this point you have 2 browser tabs with the same view URL (ending with "_All%20Videos.aspx_" or any other name). Use one browser tab to **filter by Title**, copy the corresponding filtered URL and paste it into the other tab with the list view opened in grid mode. You have to paste the filtered URL into the corresponding column, by repeating it for each record (see the following images below):
+**6)** At this point you have 2 browser tabs with the same default view URL (ending with "_All%20Videos.aspx_" or any other name). Use one browser tab to **filter by Title**, copy the corresponding filtered URL and paste it into the other tab with the list view opened in grid mode. You have to paste the filtered URL into the corresponding column, by repeating it for each record (see the following images below):
 
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Elearning-Platform/Copy-Filtered-URL.png" width="80%" height="80%">
 
