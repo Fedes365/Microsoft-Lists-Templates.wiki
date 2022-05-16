@@ -24,7 +24,7 @@ Each row is a record of Microsoft Lists that includes the information of the oth
 
 **3) EXCEL FILE UPLOAD:** upload the Excel file in a SharePoint site document library.
 
-**4) CREATE NEW LIST FROM EXCEL:** create a new list from the Excel file you've just uploaded and follow the wizard process: each column expected to contain a URL must be "_Multiple lines of text_". The other ones will contain buttons descriptions, so you can leave the standard "_Single line of text_" type.
+**4) CREATE NEW LIST FROM EXCEL:** create a new list from the Excel file you've just uploaded and follow the wizard process: each column expected to contain a URL must be "_Multiple lines of text_" **without RTF feature**. The other ones will contain buttons descriptions, so you can leave the standard "_Single line of text_" type.
 
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Elearning-Platform/Elearning-Wizard.png" width="65%" height="65%">
 
