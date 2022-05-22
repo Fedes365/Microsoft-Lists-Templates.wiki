@@ -1,13 +1,13 @@
 # Start the new year with a Microsoft Lists custom calendar!
 
-![](https://github.com/Fedes365/Calendar-Gallery/blob/main/Calendar-Gallery-Main.gif)
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-Gallery/Calendar-Gallery-Main.gif)
 
 ## How to:
-**1)** Download the Excel file available [here](https://github.com/Fedes365/Calendar-Gallery/raw/main/Calendar-Gallery.xlsx)
+**1)** Download the Excel file available [here](https://github.com/Fedes365/Microsoft-Lists-Templates/raw/main/Calendar-Gallery/Calendar-Gallery.xlsx)
 
 **2)** Create a new list from Excel and **upload** the file you've got in the previous step
 
-![](https://github.com/Fedes365/Calendar-Gallery/blob/main/Create-list-from-Excel.png) ![](https://github.com/Fedes365/Calendar-Gallery/blob/main/Upload-Excel-file.png)
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-Gallery/Create-list-from-Excel.png) ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-Gallery/Create-list-from-Excel.png)
 
 **3)** Follow the wizard process to create a new list. **Customize** the Excel table by assigning the following List column types:
 | **COLUMN NAME** | **COLUMN TYPE** |
@@ -52,7 +52,7 @@
 | **EACH CHOICE COLUMN BELOW...**                                                                                     | **... MUST CONTAIN THESE OPTIONS BELOW**                                  |
 |---------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
 | EventColor_01<br>EventColor_02<br>EventColor_03<br>EventColor_04<br>EventColor_05<br>EventColor_06<br>EventColor_07 | LightSkyBlue<br>Plum<br>Orange<br>LightGreen<br>LemonChiffon<br>LightPink |
-![](https://github.com/Fedes365/Calendar-Gallery/blob/main/Add-Color-Options.gif) | For each "_EventColor_N_" column,<br>you can copy the list of colors above ☝️<br>and quick paste them as shown in the image.
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-Gallery/Add-Color-Options.gif) | For each "_EventColor_N_" column,<br>you can copy the list of colors above ☝️<br>and quick paste them as shown in the image.
 
 **5)** **OPTIONAL STEP - TIME CHOICES**: Apply the time options to the choice columns listed below. These options will let you select a start and end time for any new event you want to add into your "calendar". **Enable the checkmark to let users fill custom values** (e.g. 14:15) You can copy the list of times below and quick paste them as you did in the previous step.
 
@@ -62,15 +62,15 @@
 
 **6)** Create a new Gallery view with name **2022**
 
-**7)** Open the list settings (gear icon in the top right corner), go to the Views section and then select the Gallery view to apply this change: ![](https://github.com/Fedes365/Calendar-Gallery/blob/main/Gallery-View-Item-Limit.png) 
+**7)** Open the list settings (gear icon in the top right corner), go to the Views section and then select the Gallery view to apply this change: ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-Gallery/Gallery-View-Item-Limit.png) 
 
-**8)** Copy the JSON code available [here](https://github.com/Fedes365/Calendar-Gallery/blob/main/Calendar-Gallery-View)
+**8)** Copy the JSON code available [here](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-Gallery/Calendar-Gallery-View)
 
 **9)** Format the gallery view that you've just created and paste the JSON code into the view formatting box (Advanced formatting mode)
 
-![](https://github.com/Fedes365/Eisenhower-Matrix/blob/main/Format-Gallery-view.png)
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-Gallery/Format-Gallery-View.png)
 
 **10)** Go back to the Gallery and use the filter (funnel icon in the top right corner) to create a view for each month selected in the filter pane. After that, you'll be able to select a specific month from the dropdown menù:
 
-![](https://github.com/Fedes365/Calendar-Gallery/blob/main/Select-Month.gif)
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-Gallery/Select-Month.gif)
 
