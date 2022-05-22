@@ -1,4 +1,3 @@
-# Start the new year with a Microsoft Lists custom calendar!
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-Gallery/Calendar-Gallery-Main.gif)
 
