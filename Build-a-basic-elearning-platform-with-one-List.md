@@ -1,5 +1,8 @@
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Elearning-Platform/Elearning-DEMO.gif)
 
+## UPDATE 01/06/2022
+This solution should be still considered as a further experiment (see [previous wiki page](https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Microsoft-Lists-File-and-Live-Previews)), given that iframes capability isn't officially documented in Microsoft Docs yet and an issue review has been submitted here: https://github.com/SharePoint/sp-dev-docs/issues/8004
+
 ## ABOUT THIS SOLUTION
 This tutorial will guide you to the creation of a basic elearning solution. The JSON code is based on a simple process: users watch **8 training videos** and take a final quiz made with Microsoft Forms. The mp4 videos must be stored in a SharePoint document library (NO OneDrive for Business). Therefore, to make everything work, users expected to watch those videos should have at least **reading access** to the library or folder where they are stored.
 This template has been tested with a 1920x1080 screen resolution.
