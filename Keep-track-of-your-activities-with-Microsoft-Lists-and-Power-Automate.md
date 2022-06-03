@@ -5,11 +5,11 @@
 
 | **COLUMN NAME** | **COLUMN TYPE** |
 |:-----------------|-----------------|
-| **Title**           | It's the default Title column where you provide a short Goal description               |
-| **PROJECT**       | Choice, so it will be easier to move a goal to another new or previously added project                |
-| **SPECIFIC**           | Multiple lines of text                |
-| **S_COLOR**     | Single line of text                |
-| **MEASURABLE**            | Multiple lines of text                |
+| **Title**           | It's the default Title column where you provide a short activity description               |
+| **STATUS**       | Single choice column to select the activity status               |
+| **PEOPLE**           | Multiple choice column to select people involved with an activity                |
+| **DATE**     | Date column                |
+| **DESCRIPTION**            | Multiple lines of text                |
 | **M_COLOR**        | Single line of text                |
 | **ATTAINABLE**   | Multiple lines of text                |
 | **A_COLOR**        | Single line of text                |
