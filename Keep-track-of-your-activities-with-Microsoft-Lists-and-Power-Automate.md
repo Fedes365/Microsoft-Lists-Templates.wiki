@@ -10,11 +10,10 @@
 | **PEOPLE**           | Multiple choice column to select people involved with an activity                |
 | **DATE**     | Date column                |
 | **DESCRIPTION**            | Multiple lines of text                |
-| **M_COLOR**        | Single line of text                |
-| **ATTAINABLE**   | Multiple lines of text                |
-| **A_COLOR**        | Single line of text                |
-| **RELEVANT**          | Multiple lines of text                |
-| **R_COLOR**        | Single line of text                |
-| **TIME-BOUND**   | Multiple lines of text                |
-| **T_COLOR**        | Single line of text                |
-| **Created**          | It's the default creation date column                |
+| **Attachments**        | This is a standard column. Make sure that it's shown in "Allitems" standard view                |
+| **ATTACHMENTS_NUMBER**   | Number column without thousands separator                |
+| **FAVOURITE**        | Single line of text                |
+| **Created**          | This is a standard column. Make sure that it's shown in "Allitems" standard view                |
+| **Created By**        | This is a standard column. Make sure that it's shown in "Allitems" standard view                |
+| **Modified**   | This is a standard column. Make sure that it's shown in "Allitems" standard view                |
+| **Modified By**        | This is a standard column. Make sure that it's shown in "Allitems" standard view                |
