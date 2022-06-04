@@ -99,7 +99,7 @@ At this point you may have noticed something weird: if a Power Automate account 
 
 How to prevent this unwanted behaviour?
 
-As explained in this tutorial made by **[Reza Dorrani](https://www.youtube.com/watch?v=oKN4_5o2NUA)**, you have to setup a trigger condition. In my example, the trigger condition checks if the item has been modified by a service account used to run the flow. If yes, the trigger condition will automatically stop the flow, then avoiding infinite loops.
+As explained in a tutorial made by **[Reza Dorrani](https://www.youtube.com/watch?v=oKN4_5o2NUA)**, you have to setup a trigger condition. In my example, the trigger condition checks if the item has been modified by a service account used to run the flow. If yes, the trigger condition will automatically stop the flow, then avoiding infinite loops.
 <br>
 <br>
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Trigger-Condition.png" width="60%" height="60%">
