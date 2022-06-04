@@ -95,7 +95,7 @@ Here is an overview of the Power Automate flow:
 
 **HOW TO AVOID INFINITE LOOP**
 <br>
-At this point you may have noticed something weird: if a Power Automate account update an item with the attachments number, then the trigger will run again, given that the item has been modified. This behaviur would lead to a infinite loop, where this flow would run again... again... and again.
+At this point you may have noticed something weird: if a Power Automate account updates an item with the attachments number, then the trigger will run again, given that the item has been **modified**. This behaviour would lead to an infinite loop, where this flow would run again... again... and again just because the service account is doing what we setup!
 
 How to prevent this unwanted behaviour?
 
