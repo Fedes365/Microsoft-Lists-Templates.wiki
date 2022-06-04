@@ -23,7 +23,7 @@ Here is a visual description of the user interface:
 | **STATUS**       | Single choice column to select the activity status               |
 | **PEOPLE**           | Person column with multiple selection enabled                |
 | **DATE**     | Date column                |
-| **DESCRIPTION**            | Multiple lines of text                |
+| **DESCRIPTION**            | Multiple lines of text. Rich text **disabled**                |
 | **Attachments**        | This is a standard column. Make sure that it's shown in "Allitems" standard view                |
 | **ATTACHMENTS_NUMBER**   | Number column without thousands separator                |
 | **FAVOURITE**        | Single line of text                |
@@ -31,3 +31,11 @@ Here is a visual description of the user interface:
 | **Created By**        | This is a standard column. Make sure that it's shown in "Allitems" standard view                |
 | **Modified**   | This is a standard column. Make sure that it's shown in "Allitems" standard view                |
 | **Modified By**        | This is a standard column. Make sure that it's shown in "Allitems" standard view                |
+<br>
+<br>
+
+**2) STATUS COLUMN FORMATTING:** Click the column name -> Column settings -> Format this column -> Switch to advanced mode.
+Copy the JSON code provided here and paste it into the column formatting box as shown in the image below:
+<br>
+<br>
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Status-column-formatting.png" width="50%" height="50%">
