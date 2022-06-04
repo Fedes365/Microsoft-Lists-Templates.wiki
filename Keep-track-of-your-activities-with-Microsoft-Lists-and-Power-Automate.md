@@ -101,6 +101,8 @@ How to prevent this unwanted behaviour?
 
 As explained in this tutorial made by Reza Dorrani, you have to setup a trigger condition. In my example, the trigger condition check if the item has been modified by a service account used to run the flow. If yes, the trigger condition will automatically stop the flow, avoiding infinite loops.
 <br>
-![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Trigger-Condition.png)
+<br>
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Trigger-Condition.png" width="70%" height="70%">
+
 
 
