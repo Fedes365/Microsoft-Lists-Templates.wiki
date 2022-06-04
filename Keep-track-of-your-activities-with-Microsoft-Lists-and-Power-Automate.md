@@ -21,7 +21,7 @@ Here is a visual description of the user interface:
 |:-----------------|-----------------|
 | **Title**           | It's the default Title column where you provide a short activity description               |
 | **STATUS**       | Single choice column to select the activity status               |
-| **PEOPLE**           | Multiple choice column to select people involved with an activity                |
+| **PEOPLE**           | Person column with multiple selection enabled                |
 | **DATE**     | Date column                |
 | **DESCRIPTION**            | Multiple lines of text                |
 | **Attachments**        | This is a standard column. Make sure that it's shown in "Allitems" standard view                |
