@@ -103,6 +103,11 @@ As explained in a tutorial made by **[Reza Dorrani](https://www.youtube.com/watc
 <br>
 <br>
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Trigger-Condition.png" width="60%" height="60%">
+<br>
+<br>
+**ONE MORE THING...**
+<br>
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Item-Info.png)
 
 
 
