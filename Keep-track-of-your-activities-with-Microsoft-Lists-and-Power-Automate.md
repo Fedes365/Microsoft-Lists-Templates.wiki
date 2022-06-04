@@ -74,5 +74,11 @@ Copy the JSON code provided **[here](https://github.com/Fedes365/Microsoft-Lists
 <br>
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Final-Result.png)
+<br>
+<br>
+## GET NUMBER OF ATTACHMENTS WITH POWER AUTOMATE
 
+These additional tutorial will help you create a flow to get the number of attachments when added to a record. This process is not mandatory, given that the attachments icon is displayed when one or more files are added to a list item. Anyway, the total number of attachments could provide a more detailed info.
+Here is an overview of the Power Automate flow:
+<br>
 
