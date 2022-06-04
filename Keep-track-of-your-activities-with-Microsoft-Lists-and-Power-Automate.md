@@ -35,7 +35,7 @@ Here is a visual description of the user interface:
 <br>
 
 **2) STATUS COLUMN FORMATTING:** Click the column name -> Column settings -> Format this column -> Switch to advanced mode.
-Copy the JSON code provided here and paste it into the column formatting box as shown in the image below:
+Copy the JSON code provided **[here](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Status-column.json)** and paste it into the column formatting box as shown in the image below:
 <br>
 <br>
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Status-column-formatting.png" width="50%" height="50%">
