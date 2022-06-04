@@ -73,7 +73,6 @@ Copy the JSON code provided **[here](https://github.com/Fedes365/Microsoft-Lists
 **8) FINAL RESULT SAMPLE:** Here is a sample of the final result you should get after following the steps of this tutorial:
 <br>
 
-<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Final-Result.png" width="80%" height="80%">
-
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Final-Result.png)
 
 
