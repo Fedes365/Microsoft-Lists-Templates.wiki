@@ -39,3 +39,41 @@ Copy the JSON code provided **[here](https://github.com/Fedes365/Microsoft-Lists
 <br>
 <br>
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Status-column-formatting.png" width="50%" height="50%">
+<br>
+<br>
+
+**3) LIST VIEW CREATION:** Create  a new list view and provide a custon name (**Don't delete the default All Items view!**):
+<br>
+
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Create-List-View.png" width="50%" height="50%">
+<br>
+<br>
+
+**4) ATTACHMENTS COLUMN:** Hide the attachments column. Yes, you've got it right... you have to hide it from this custom view to make it work properly.
+<br>
+<br>
+**5) GROUP BY DATE:** Go to the list settings, scroll down and click on the custom view you've just created. Scroll down again and apply the following settings:
+<br>
+
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Group-by-Date.png" width="70%" height="70%">
+<br>
+<br>
+
+**6) JSON CODE:** Copy the JSON code available **[here](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Activity-View-Formatting.json)**
+<br>
+<br>
+
+**7) LIST VIEW FORMATTING:** Paste the JSON code into the view formatting box (Advanced formatting mode)
+<br>
+
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Paste-JSON.png" width="50%" height="50%">
+<br>
+<br>
+
+**8) FINAL RESULT SAMPLE:** Here is a sample of the final result you should get after following the steps of this tutorial:
+<br>
+
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Final-Result.png" width="70%" height="70%">
+
+
+
