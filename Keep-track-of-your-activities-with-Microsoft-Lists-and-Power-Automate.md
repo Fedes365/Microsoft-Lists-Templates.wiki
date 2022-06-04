@@ -20,7 +20,7 @@ Here is a visual description of the user interface:
 | **COLUMN NAME** | **COLUMN TYPE** |
 |:-----------------|-----------------|
 | **Title**           | It's the default Title column where you provide a short activity description               |
-| **STATUS**       | Single choice column to select the activity status               |
+| **STATUS**       | Single choice column to select the activity status. This column has the following choices: In progress, Completed, Planned, Rejected               |
 | **PEOPLE**           | Person column with multiple selection enabled                |
 | **DATE**     | Date column                |
 | **DESCRIPTION**            | Multiple lines of text. Rich text **disabled**                |
