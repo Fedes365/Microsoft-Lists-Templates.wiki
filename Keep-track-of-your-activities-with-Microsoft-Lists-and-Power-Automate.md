@@ -94,9 +94,13 @@ Here is an overview of the Power Automate flow:
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Attachments-flow.png)
 
 **HOW TO AVOID INFINITE LOOP**
-At this point you may have noticed something weird: if a Power Automate account edit an item to update the attachments number, then the trigger will run again given that an item has been modified. This behaviur would lead to a loop, where this flow runs again... again... and again.
+<br>
+At this point you may have noticed something weird: if a Power Automate account update an item with the attachments number, then the trigger will run again, given that the item has been modified. This behaviur would lead to a infinite loop, where this flow would run again... again... and again.
 
 How to prevent this unwanted behaviour?
 
+As explained in this tutorial made by Reza Dorrani, you have to setup a trigger condition. In my example, the trigger condition check if the item has been modified by a service account used to run the flow. If yes, the trigger condition will automatically stop the flow, avoiding infinite loops.
+<br>
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Trigger-Condition.png)
 
 
