@@ -22,7 +22,7 @@ Here is a visual description of the user interface:
 |:-----------------|-----------------|
 | **Title**           | It's the default Title column where you provide a short activity description               |
 | **STATUS**       | Single choice column to select the activity status. This column has the following choices: In progress, Completed, Planned, Rejected               |
-| **PEOPLE**           | Person column with multiple selection enabled                |
+| **PEOPLE**           | Person column with multiple selection enabled. You may want to use it to associate other people to a specific item.                |
 | **DATE**     | Date column                |
 | **DESCRIPTION**            | Multiple lines of text. Rich text **disabled**                |
 | **Attachments**        | This is a standard column. Make sure that it's shown in "Allitems" standard view                |
