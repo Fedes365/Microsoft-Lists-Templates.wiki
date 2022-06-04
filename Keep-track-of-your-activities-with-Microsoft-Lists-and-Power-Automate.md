@@ -55,7 +55,7 @@ Copy the JSON code provided **[here](https://github.com/Fedes365/Microsoft-Lists
 **5) GROUP BY DATE:** Go to the list settings, scroll down and click on the custom view you've just created. Scroll down again and apply the following settings:
 <br>
 
-<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Group-by-Date.png" width="70%" height="70%">
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Group-by-Date.png" width="80%" height="80%">
 <br>
 <br>
 
