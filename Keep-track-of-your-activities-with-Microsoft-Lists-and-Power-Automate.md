@@ -6,7 +6,7 @@ This tutorial will help you create a custom list to keep track of what's importa
 A new record is added through the "**_+ New_**" default button. After a new record is added, users are able to edit a record "_in place_", thanks to an extensive use of **[inlineEditField](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-advanced#inline-editing)** property. Alternatively, they can edit a record by using the well known standard right side pane.
 
 This template has been tested with a **1920x1080** screen resolution.
-All the Microsoft apps icons are point to this URL: **[https://developer.microsoft.com/en-us/fluentui#/styles/web/office-brand-icons](https://developer.microsoft.com/en-us/fluentui#/styles/web/office-brand-icons)**
+All Microsoft apps icons come from this URL: **[https://developer.microsoft.com/en-us/fluentui#/styles/web/office-brand-icons](https://developer.microsoft.com/en-us/fluentui#/styles/web/office-brand-icons)**
 
 ## SOLUTION BREAKDOWN
 Here is a visual description of the user interface:
