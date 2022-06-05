@@ -76,6 +76,7 @@ Copy the JSON code provided **[here](https://github.com/Fedes365/Microsoft-Lists
 <br>
 Go to row number 773 of the JSON code and paste your list ID. If you don't know where your list ID is, here is how to find it:
 <br>
+<br>
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Your-List-ID.png)
 <br>
 <br>
