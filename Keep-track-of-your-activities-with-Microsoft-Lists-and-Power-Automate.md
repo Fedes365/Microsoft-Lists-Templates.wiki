@@ -105,6 +105,15 @@ As explained in a tutorial made by **[Reza Dorrani](https://www.youtube.com/watc
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Trigger-Condition.png" width="60%" height="60%">
 <br>
 <br>
+**WAIT A MINUTE! WHY NOT USING LENGTH OPERATOR IN JSON?**
+<br>
+Because it doesn't work with JSON. Here is a visual proof:
+<br>
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Attachments-Explanation.png)
+<br>
+Therefore, we need another way to fetch the attachments number: **Power Automate**.
+<br>
+<br>
 **ONE MORE THING...**
 <br>
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Item-Info.png)
