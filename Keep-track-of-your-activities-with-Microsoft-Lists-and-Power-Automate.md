@@ -127,6 +127,9 @@ Therefore, we need another way to fetch the attachments number: **Power Automate
 **ONE MORE THING...**
 <br>
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Item-Info.png)
+<br>
+<br>
+<br>
 
 
 
