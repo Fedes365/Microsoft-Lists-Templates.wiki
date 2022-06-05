@@ -74,6 +74,11 @@ Copy the JSON code provided **[here](https://github.com/Fedes365/Microsoft-Lists
 **8) INSERT YOUR LIST ID INTO THE JSON CODE:**
 <br>
 <br>
+Go to row number 773 of the JSON code and paste your list ID. If you don't know where your list ID is, here is how to find it:
+<br>
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Your-List-ID.png)
+<br>
+<br>
 
 **9) FINAL RESULT SAMPLE:** Here is a sample of the final result you should get in Microsoft Teams after following the steps of this tutorial:
 <br>
