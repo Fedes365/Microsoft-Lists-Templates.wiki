@@ -23,18 +23,15 @@ Here is the **[data table](https://docs.google.com/spreadsheets/d/17ee-fY9iGQbRz
 **2) LIST VIEW CREATION:** Create  a new list view and provide a custon name.
 
 <br>
-<br>
 
 **3) JSON CODE:** Copy the JSON code available **[here](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/GANTT%20Chart/GANTT-View.json)**
 
-<br>
 <br>
 
 **4) LIST VIEW FORMATTING:** Paste the JSON code into the view formatting box (Advanced formatting mode)
 <br>
 
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/GANTT%20Chart/Paste-JSON.png" width="50%" height="50%">
-<br>
 <br>
 
 **5) FINAL RESULT:** Here is a sample of the final result you should get in Microsoft Teams after following the steps of this tutorial:
