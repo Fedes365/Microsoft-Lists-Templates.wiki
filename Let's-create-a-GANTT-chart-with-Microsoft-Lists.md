@@ -33,6 +33,7 @@ Here is the **[data table](https://docs.google.com/spreadsheets/d/17ee-fY9iGQbRz
 
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/GANTT%20Chart/Paste-JSON.png" width="50%" height="50%">
 <br>
+<br>
 
 **5) FINAL RESULT:** Here is a sample of the final result you should get in Microsoft Teams after following the steps of this tutorial:
 
