@@ -2,7 +2,7 @@
 
 A **GANTT** is often defined as "_a type of bar chart that illustrates a project schedule. This chart lists the tasks to be performed on the vertical axis, and time intervals on the horizontal axis. The width of the horizontal bars in the graph shows the duration of each activity._"
 
-Here is the **[data table](https://docs.google.com/spreadsheets/d/17ee-fY9iGQbRzHHiH50iEYnEW1kiAaVj/edit?usp=sharing&ouid=117596024150503181288&rtpof=true&sd=true)** I used for my GANTT chart. Besides the Title column, all those ones contained in the data table I shared are mandatory, in order to get what you see in that view. Other columns may be added if a not GANTT view is needed (a normal list):
+Here is the **[data table](https://docs.google.com/spreadsheets/d/17ee-fY9iGQbRzHHiH50iEYnEW1kiAaVj/edit?usp=sharing&ouid=117596024150503181288&rtpof=true&sd=true)** I used as a sample for my GANTT chart. Besides the Title column, all those ones contained in the data table I shared are mandatory, in order to get what you see in that view. Other columns may be added if a not GANTT view is needed (a normal list):
 
 ## How to:
 
