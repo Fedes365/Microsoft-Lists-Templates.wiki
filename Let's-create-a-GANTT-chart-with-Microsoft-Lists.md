@@ -10,7 +10,7 @@ Here is the **[data table](https://docs.google.com/spreadsheets/d/17ee-fY9iGQbRz
 
 | **COLUMN NAME** | **COLUMN TYPE** |
 |:-----------------|-----------------|
-| **Title**           | It's the default Title column where you provide a short activity description               |
+| **Title**           | It's the default Title column where you provide a short activity description.               |
 | **ProjectStart**       | Date column               |
 | **ProjectDue**           | Date column                |
 | **TaskStart**     | Date column                |
