@@ -18,7 +18,6 @@ Here is the **[data table](https://docs.google.com/spreadsheets/d/17ee-fY9iGQbRz
 | **Progress**        | Number column with percent, zero decilmals and 100 max value.                |
 
 <br>
-<br>
 
 **2) LIST VIEW CREATION:** Create  a new list view and provide a custon name.
 
