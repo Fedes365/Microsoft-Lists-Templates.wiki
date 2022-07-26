@@ -8,7 +8,7 @@ This guide will help you to get a basic knowledge of Microsoft Lists custom JSON
 ***
 <br>
 
-### Conditional view formatting based on a specific column
+### Conditional view formatting based on a single choice column
 
 The following image shows an example of conditional formatting applied to a calendar view, based on a single choice column named **PROJECT**:
 
