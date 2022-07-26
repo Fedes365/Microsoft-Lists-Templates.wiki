@@ -1,8 +1,8 @@
 This guide will help you to get a basic knowledge of Microsoft Lists custom JSON formatting for calendar views. All the instructions provided here are focused on 3 main use cases:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **1.** **[Conditional formatting based on a single choice column](https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/_new#conditional-view-formatting-based-on-a-specific-column)**<br><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **2.** **[Conditional formatting with specific date/now comparison](https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Calendar-view-basic-knowledge/_edit#conditional-formatting-with-specific-datenow-comparison)**<br><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **3.** **[Conditional formatting based on person column internal properities](https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Calendar-view-basic-knowledge/_edit#conditional-formatting-based-on-person-column-internal-properities)**<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **2.** **[Conditional formatting with specific date/now comparison](https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Calendar-view-basic-knowledge#conditional-formatting-with-specific-datenow-comparison)**<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **3.** **[Conditional formatting based on person column internal properities](https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Calendar-view-basic-knowledge#conditional-formatting-based-on-person-column-internal-properities)**<br><br>
 
 
 ***
