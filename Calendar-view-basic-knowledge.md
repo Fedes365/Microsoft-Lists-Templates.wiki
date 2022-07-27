@@ -3,15 +3,15 @@
 <br>
 This guide will help you to get a basic knowledge of Microsoft Lists custom JSON formatting for calendar views. The instructions provided here are focused on 3 main use cases:<br><br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **1.** **[Conditional formatting based on a single choice column](https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Calendar-view-basic-knowledge#conditional-view-formatting-based-on-a-single-choice-column)**<br><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **2.** **[Conditional formatting with specific date/now comparison](https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Calendar-view-basic-knowledge#conditional-formatting-with-specific-datenow-comparison)**<br><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **3.** **[Conditional formatting based on person column internal properities](https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Calendar-view-basic-knowledge#conditional-formatting-based-on-person-column-internal-properities)**<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **1.** **[Conditional formatting based on a single choice column](https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Calendar-view-basic-knowledge#1-conditional-view-formatting-based-on-a-single-choice-column)**<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **2.** **[Conditional formatting with specific date/now comparison](https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Calendar-view-basic-knowledge#2-conditional-formatting-with-specific-datenow-comparison)**<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **3.** **[Conditional formatting based on person column internal properities](https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Calendar-view-basic-knowledge#3-conditional-formatting-based-on-person-column-internal-properities)**<br><br>
 
 
 ***
 <br>
 
-### Conditional view formatting based on a single choice column
+### 1. Conditional view formatting based on a single choice column
 
 In this case, we want to highlight and mark an event based on its assigned category. The following image shows an example of conditional formatting applied to a calendar view, based on a single choice column named **PROJECT**:
 
@@ -50,7 +50,7 @@ The gif image below shows the final result:
 
 <br>
 
-### Conditional formatting with specific date/now comparison
+### 2. Conditional formatting with specific date/now comparison
 
 This use case implementation brings some new and interesting things. We can apply a conditional formatting by performing a comparison between a specific date, such as the end date and another specific date or even **[@now](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#now)**. To make everything works correctly, Microsoft introduced a new operator, not documented yet but used in OOTB formatting).<br>
 This new operator is **toDateString()** and when used, it will convert a date into a "_short and friendly_" format. For example, a date originally expressed as 07/07/2022, thanks to this operator would be converted into **Wed Jul 27 2022**. Apparently, the result **will not vary** based on user's locale.<br>
@@ -74,7 +74,7 @@ The following image shows the final result, taking 27 of July as today:
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-View/Date-comparison.png)
 
-### Conditional formatting based on person column internal properities
+### 3. Conditional formatting based on person column internal properities
 
 Calendar view formatting allows to apply a conditional formatting based on a [person internal metadata](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#currentfield) related to a specific event. For example, if we want do conditionally display an event based on the Department of a person, first we should create a proper person column named PROJECT (this is the column name used in this example).<br><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * If the department is **Marketing** the color applied will be green.<br>
