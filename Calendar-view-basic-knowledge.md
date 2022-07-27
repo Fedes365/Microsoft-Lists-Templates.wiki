@@ -39,7 +39,7 @@ The JSON code below makes use of SharePoint Online Modern UI classes to apply co
 
 ### 🧱 Let's break down the JSON code! 🧱
 
-The image below breaks the JSON code into smaller parts and highlight each color block. As we can see, the code structure is the same for each color block, which makes use of the **if** operators to check progressively if a condition is met or not. The optional property **@isSelected** allows boolean values (**true** or **false**) and it's useful if we want to further apply a conditional formatting if an items (a calendar bar) is selected or not.<br><br>
+The image below breaks the JSON code into smaller parts and highlights each color block. As we can see, the code structure is the same for each color block, which makes use of the **if** operators to check progressively if a condition is met or not. The optional property **@isSelected** allows boolean values (**true** or **false**) and it's useful if we want to further apply a conditional formatting if an items (a calendar bar) is selected or not.<br><br>
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-View/Code-breakdown-description.png)
 
