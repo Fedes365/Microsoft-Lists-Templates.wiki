@@ -93,5 +93,5 @@ The JSON code below makes use of SharePoint Online Modern UI classes to apply co
 
 
 The following image shows the final result, based on Megan Bowen (**Marketing** department) and Adele Vance (**Finance** department):<br><br>
-![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-View/Calendar-Person-View.png)
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-View/Calendar-Person-View.png)<br><br>
 
