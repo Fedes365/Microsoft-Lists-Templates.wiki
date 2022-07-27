@@ -39,6 +39,7 @@ The JSON code below makes use of SharePoint Online Modern UI classes to apply co
 
 ### 🧱 Let's break down the JSON code! 🧱
 <br>
+The image belows breaks the JSON code into smaller parts and highlight each color block. As we can see, the code structure is the same for each color block, which makes use of the **if** operators to check progressively if a condition is met or not. The optional property **@isSelected** allows boolean values (**true** or **false**) and it's useful if we want to further apply a conditional formatting if an items (a calendar bar) is selected or not.<br><br>
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-View/Code-breakdown-description.png)
 
@@ -53,7 +54,7 @@ The gif image below shows the final result:
 ### 2. Conditional formatting with specific date/now comparison
 
 This use case implementation brings some new and interesting things. We can apply a conditional formatting by performing a comparison between a specific date, such as the end date and another specific date or even **[@now](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#now)**. To make everything works correctly, Microsoft introduced a new operator, not documented yet but used in OOTB formatting).<br>
-This new operator is **toDateString()** and when used, it will convert a date into a "_short and friendly_" format. For example, a date originally expressed as 07/07/2022, thanks to this operator would be converted into **Wed Jul 27 2022**. Apparently, the result **will not vary** based on user's locale.<br>
+This new operator is **toDateString()** and when used, it will convert a date into a "_short and friendly_" format. For example, a date originally expressed as 07/07/2022, thanks to this new operator the date would be converted into **Wed Jul 27 2022**. Apparently, the result **will not vary** based on user's locale.<br>
 In the following example, we want apply a conditional formatting by checking the end date along with **[@now](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#now)**.<br><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * If the end date is **before** now (or today), the color will be red.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * If the end date is **equal** to now (or today), the color applied will be cyan.<br>
