@@ -10,7 +10,7 @@ This guide will help you to get a basic knowledge of Microsoft Lists custom JSON
 
 ### Conditional view formatting based on a single choice column
 
-The following image shows an example of conditional formatting applied to a calendar view, based on a single choice column named **PROJECT**:
+In this case, we want to highlight and mark an event based on its assigned category. The following image shows an example of conditional formatting applied to a calendar view, based on a single choice column named **PROJECT**:
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-View/calendar-view-formatting.png)
 
@@ -49,6 +49,8 @@ The gif image below shows the final result:
 
 ### Conditional formatting with specific date/now comparison
 
+This use case implementation brings some new and interesting things. We can apply a conditional formatting by performing a comparison between a specific date, such as the end date and another specific date or even **[@now](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#now)**. To make everything works correctly, Microsoft introduced a new operator, not documented yet but used in OOTB formatting).<br>
+This new operator is **toDateString()** and when used, it will convert a date 
 <br>
 
 ### Conditional formatting based on person column internal properities
