@@ -5,7 +5,7 @@ This guide will help you to get a basic knowledge of Microsoft Lists custom JSON
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **1.** **[Conditional formatting based on a single choice column](https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Calendar-view-basic-knowledge#1-conditional-view-formatting-based-on-a-single-choice-column)**<br><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **2.** **[Conditional formatting with specific date/now comparison](https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Calendar-view-basic-knowledge#2-conditional-formatting-with-specific-datenow-comparison)**<br><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **3.** **[Conditional formatting based on person column internal properities](https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Calendar-view-basic-knowledge#3-conditional-formatting-based-on-person-column-internal-properities)**<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **3.** **[Conditional formatting based on person column internal properties](https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Calendar-view-basic-knowledge#3-conditional-formatting-based-on-person-column-internal-properties)**<br><br>
 
 
 ***
@@ -75,7 +75,7 @@ The following image shows the final result, taking 27 of July as today:
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-View/Date-comparison.png)
 
-### 3. Conditional formatting based on person column internal properities
+### 3. Conditional formatting based on person column internal properties
 
 Calendar view formatting allows to apply a conditional formatting based on a [person internal metadata](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#currentfield) related to a specific event. For example, if we want do conditionally display an event based on the Department of a person, first we should create a proper person column named PROJECT (this is the column name used in this example).<br><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * If the department is **Marketing** the color applied will be green.<br>
