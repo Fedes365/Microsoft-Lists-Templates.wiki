@@ -77,8 +77,8 @@ The following image shows the final result, taking 27 of July as today:
 ### Conditional formatting based on person column internal properities
 
 Calendar view formatting allows to apply a conditional formatting based on a [person internal metadata](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#currentfield) related to a specific event. For example, if we want do conditionally display an event based on the Department of a person, first we should create a proper person column named PROJECT (this is the column name used in this example).<br><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * If the department is **Marketing** the color will be green.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * If the department is **Finance** the color will be yellow.<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * If the department is **Marketing** the color applied will be green.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * If the department is **Finance** the color applied will be yellow.<br><br>
 The JSON code below makes use of SharePoint Online Modern UI classes to apply colors, borders and a hover effect through the **[Excel-style expression syntax](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#excel-style-expressions)**:
 
 
