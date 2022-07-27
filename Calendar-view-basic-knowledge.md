@@ -34,8 +34,7 @@ The JSON code below makes use of SharePoint Online Modern UI classes to apply co
 ```
 <br>
 
-### ⬆️ Let's break down the JSON code above! ⬆️
-<br>
+### 🧱 Let's break down the JSON code! 🧱
 <br>
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-View/Code-breakdown-description.png)
