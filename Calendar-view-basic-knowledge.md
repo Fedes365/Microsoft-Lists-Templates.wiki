@@ -14,7 +14,7 @@ The following image shows an example of conditional formatting applied to a cale
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-View/calendar-view-formatting.png)
 
-![SharePoint list calendar formatting](../images/calendar-view-formatting.png)
+![](../images/calendar-view-formatting.png)
 
 In this example, **PROJECT** column has the following options:
 - Project A
