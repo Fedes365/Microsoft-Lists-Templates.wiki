@@ -50,7 +50,14 @@ The gif image below shows the final result:
 ### Conditional formatting with specific date/now comparison
 
 This use case implementation brings some new and interesting things. We can apply a conditional formatting by performing a comparison between a specific date, such as the end date and another specific date or even **[@now](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#now)**. To make everything works correctly, Microsoft introduced a new operator, not documented yet but used in OOTB formatting).<br>
-This new operator is **toDateString()** and when used, it will convert a date 
+This new operator is **toDateString()** and when used, it will convert a date into a "_short and friendly_" format. For example, a date originally expressed as 07/07/2022, thanks to this operator would be converted into **Wed Jul 27 2022**. Apparently, the result **will not vary** based on user's locale.<br>
+In the following example, we want apply a conditional formatting by checking the end date along with **[@now](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#now)**.<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * If the end date is **before** now (or today), the color will be red.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * If the end date is **equal** to now (or today), the color applied will be cyan.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * If the end date is **after** now (or today), the applied color will be green.<br><br>
+The following image shows the final result, taking 27 of July as today:
 <br>
+<br>
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-View/Date-comparison.png)
 
 ### Conditional formatting based on person column internal properities
