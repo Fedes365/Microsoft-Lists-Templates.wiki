@@ -58,9 +58,39 @@ In the following example, we want apply a conditional formatting by checking the
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * If the end date is **before** now (or today), the color will be red.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * If the end date is **equal** to now (or today), the color applied will be cyan.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * If the end date is **after** now (or today), the applied color will be green.<br><br>
+The JSON code below makes use of SharePoint Online Modern UI classes to apply colors, borders and a hover effect through the **[Excel-style expression syntax](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#excel-style-expressions)**:
+
+
+```
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/sp/v2/calendar-formatting.schema.json",
+  "additionalEventClass": "=if(Date(toDateString(Date([$EndDate]))) > Date(toDateString(Date(@now))) && @isSelected == false, 'sp-css-backgroundColor-successBackground50 sp-css-color-BlackText ms-bgColor-sharedGreenCyan10--hover ms-fontColor-white--hover sp-css-borderColor-GreenText', if(Date(toDateString(Date([$EndDate]))) > Date(toDateString(Date(@now))) && @isSelected == true, 'ms-bgColor-green sp-css-color-WhiteText', if(Date(toDateString(Date([$EndDate]))) == Date(toDateString(Date(@now))) && @isSelected == false, 'ms-bgColor-communicationTint20 sp-css-color-BlackText ms-bgColor-sharedCyanBlue10--hover ms-fontColor-white--hover sp-css-borderColor-BlueText', if(Date(toDateString(Date([$EndDate]))) == Date(toDateString(Date(@now))) && @isSelected == true, 'sp-css-backgroundColor-BlueText sp-css-color-WhiteText', if(Date(toDateString(Date([$EndDate]))) < Date(toDateString(Date(@now))) && @isSelected == false, 'sp-css-backgroundColor-BgPeach sp-css-color-BlackText ms-bgColor-sharedRed10--hover ms-fontColor-white--hover sp-css-borderColor-RedText', if(Date(toDateString(Date([$EndDate]))) < Date(toDateString(Date(@now))) && @isSelected == true, 'sp-css-backgroundColor-redDark sp-css-color-WhiteText',''))))))"
+}
+```
+<br>
 The following image shows the final result, taking 27 of July as today:
 <br>
 <br>
+
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-View/Date-comparison.png)
 
 ### Conditional formatting based on person column internal properities
+
+Calendar view formatting allows to apply a conditional formatting based on a [person internal metadata](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#currentfield) related to a specific event. For example, if we want do conditionally display an event based on the Department of a person, first we should create a proper person column named PROJECT (this is the column name used in this example).<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * If the department is **Marketing** the color will be green.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * If the department is **Finance** the color will be yellow.<br><br>
+The JSON code below makes use of SharePoint Online Modern UI classes to apply colors, borders and a hover effect through the **[Excel-style expression syntax](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-syntax-reference#excel-style-expressions)**:
+
+
+```
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/sp/v2/calendar-formatting.schema.json",
+  "additionalEventClass": "=if([$MANAGER.department] =='Marketing' && @isSelected == false, 'sp-css-backgroundColor-successBackground50 sp-css-color-BlackText ms-bgColor-sharedGreenCyan10--hover ms-fontColor-white--hover sp-css-borderColor-GreenText', if([$MANAGER.department] =='Marketing' && @isSelected == true, 'ms-bgColor-green sp-css-color-WhiteText', if([$MANAGER.department] =='Finance' && @isSelected == false, 'sp-css-backgroundColor-BgGold sp-css-color-BlackText sp-css-borderColor-BrownText ms-bgColor-yellow--hover ms-fontColor-white--hover', if([$MANAGER.department] =='Finance' && @isSelected == true, 'ms-bgColor-sharedOrange10 sp-css-color-BlackText', ''))))"
+}
+```
+<br>
+
+
+The following image shows the final result, based on Megan Bowen (**Marketing** department) and Adele Vance (**Finance** department):<br><br>
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-View/Calendar-Person-View.png)
+
