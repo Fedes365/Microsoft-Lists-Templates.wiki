@@ -1,4 +1,6 @@
 ## Welcome to my Microsoft Lists Templates wiki!
 
 ### Select a tutorial from the right pane to learn more about Microsoft Lists JSON formatting!
+<p align="center">
 <a href="https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/column-formatting" title="video text"><img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-Card.svg" width="25%" height="25%"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/column-formatting" title="video text"><img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-Card.svg" width="25%" height="25%"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/column-formatting" title="video text"><img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Calendar-Card.svg" width="25%" height="25%"></a>
+</p>
