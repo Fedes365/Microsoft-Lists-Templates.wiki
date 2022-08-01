@@ -45,12 +45,12 @@ To achieve this result, you'll need the following columns:
 | **LINK**     | Required hyperlink column to let users click on the OPEN button displayed in the gallery view                |
 
 <br>
-🔹The AVERAGE column is a single line of text type because of a current bug affecting column numbers as reported [here](https://github.com/SharePoint/sp-dev-docs/issues/7563).<br>
-🔹The RATING column should contain the [following JSON](https://github.com/Fedes365/Stars-Rating/blob/main/Advanced-Rating-Column) to make everything work properly.<br>
-🔹The DESCRIPTION is meant to contain a short description up to this lenght: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.<br>
-🔹LINK is a multiline text column to overcome the 255 maximum characters limitation of the standard hyperlink one.<br>
-🔹VOTERS will contain the voters' names along with 👇<br>
-🔹DETAILS column, which provides additional info about what rating has been submitted for a specific item.
+🔹The **AVERAGE** column is a single line of text type because of a current bug affecting column numbers as reported [here](https://github.com/SharePoint/sp-dev-docs/issues/7563).<br>
+🔹The **RATING** column should contain the [following JSON](https://github.com/Fedes365/Stars-Rating/blob/main/Advanced-Rating-Column) to make everything work properly.<br>
+🔹The **DESCRIPTION** is meant to contain a short description up to this lenght: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.<br>
+🔹**LINK** is a multiline text column to overcome the 255 maximum characters limitation of the standard hyperlink one.<br>
+🔹**VOTERS** will contain the voters' names along with 👇<br>
+🔹**DETAILS** column, which provides additional info about what rating has been submitted for a specific item.
 <br>
 <br>
 If you also apply [this JSON](https://github.com/Fedes365/Stars-Rating/blob/main/List-Rating-View) to format the list view, this is the result you would get 👇
