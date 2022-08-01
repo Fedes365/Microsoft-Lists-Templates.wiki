@@ -34,10 +34,8 @@ To achieve this result, you'll need the following columns:
 | **COLUMN NAME** | **COLUMN TYPE** |
 |:-----------------|-----------------|
 | **Title**           | It's the default Title column                |
-| **RATING**       | Required number column with 0 decimals, 0 default value and no thousands separator
-                |
-| **AVERAGE**           | Required single line text column
-                |
+| **RATING**       | Required number column with 0 decimals, 0 default value and no thousands separator|
+| **AVERAGE**           | Required single line text column|
 | **AGGREGATE**     | Required number column with thousands separator                |
 | **VOTES**     | Required number column with thousands separator                |
 | **VOTERS**     | Required people picker column with multiple selection enabled                |
@@ -45,6 +43,7 @@ To achieve this result, you'll need the following columns:
 | **PICTURE**     | Optional image column to upload pictures for the gallery view, recommended for a better user experience                |
 | **DESCRIPTION**     | Optional single line text column, recommended for a better user experience                |
 | **LINK**     | Required hyperlink column to let users click on the OPEN button displayed in the gallery view                |
+
 <br>
 🔹The AVERAGE column is a single line of text type because of a current bug affecting column numbers as reported [here](https://github.com/SharePoint/sp-dev-docs/issues/7563).<br>
 🔹The RATING column should contain the [following JSON](https://github.com/Fedes365/Stars-Rating/blob/main/Advanced-Rating-Column) to make everything work properly.<br>
