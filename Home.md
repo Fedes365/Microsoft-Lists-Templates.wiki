@@ -1,4 +1,4 @@
-## Welcome to my Microsoft Lists Templates wiki!
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Microsoft-Lists-Wiki-Title.svg)
 
 ### Select a tutorial from the cards below to learn more about Microsoft Lists JSON formatting!
 <p align="center">
