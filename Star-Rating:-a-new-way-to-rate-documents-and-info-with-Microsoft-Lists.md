@@ -63,9 +63,11 @@ Given that setValue is supported in gallery view too, for each item displayed it
 
 After applying the JSON code provided [here](https://github.com/Fedes365/Stars-Rating/blob/main/Gallery-View-Rating), you should get this result 👇
 <br>
+<br>
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Stars%20Rating/Gallery-View-Result.gif)
 <br>
 <br>
 And here is what a user would see if a gallery would be displayed through a SharePoint web page embedded in Microsoft Teams 👇
+<br>
 <br>
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Stars%20Rating/Rating-in-Teams.png)
