@@ -8,6 +8,11 @@ A new record is added through the "**_+ New_**" default button. After a new reco
 This template has been tested with a **1920x1080** screen resolution.
 All Microsoft apps icons come from this URL: **[https://developer.microsoft.com/en-us/fluentui#/styles/web/office-brand-icons](https://developer.microsoft.com/en-us/fluentui#/styles/web/office-brand-icons)**
 
+## WHAT'S THE LOGIC BEHIND THIS?
+The image below provides a quick illustration of the main goal of this template: providing professionals with a tool to **work better and in less time**. Modularity and flexibility of this template allow to tailor a list to different business scenarios, use cases and people needs.
+
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Activity%20Tracking/Activity-Tracking-Overview.png)
+
 ## SOLUTION BREAKDOWN
 Here is a visual description of the user interface:
 
