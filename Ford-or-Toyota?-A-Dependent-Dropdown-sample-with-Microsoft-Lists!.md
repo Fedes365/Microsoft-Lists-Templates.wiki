@@ -1,0 +1,52 @@
+<img src="https://github.com/Fedes365/Communication-Materials/blob/main/Cascading%20Dropdown/Cascading.gif"  width="700">
+
+When it comes to tracking data, sooner or later users may need to implement and use a sorting of the available options, depending if one or more conditions are met or not somewhere else. This mechanism is supported for instance by Microsoft Forms thanks to its <a href="https://support.microsoft.com/en-us/office/use-branching-logic-in-microsoft-forms-16634fda-eddb-44da-856d-6a8213f0d8bb">branching logic</a> or by Microsoft Excel as explained <a href="https://www.youtube.com/watch?v=vh2jdOQ5VLs">here</a> and <a href="https://www.youtube.com/watch?v=7mo4COng7Sg">here</a>.<br>
+Now it's Microsoft Lists turn and thanks to some JSON formatting features we can track data and select them conditionally, based on previous choices.
+Here is a basic step-by-step tutorial to create our first dependent dropdown menù.
+
+## Example description
+
+Let's say that we want to track data of a car fleet in our organization. Currently, our organization manages cars coming from two brands: Ford and Toyota. For each item created in Microsoft Lists, we want to select one of these two car brand from a drop-down menù and a corresponding available car model from another drop-down menù. The available car models options must be shown in just one drop-down menù, according to the brand we have previously selected.
+
+## How to
+Let's create a new list from scratch with the following columns, including its exact names:
+
+Title: it's the default single line of text column. You can make it not mandatory through the advanced list settings.<br>
+CAR_USER: people column. You can setup single or multiple choice.<br>
+CAR_BRAND: single choice column. Setup the following options: Ford and Toyota<br>
+FORD_CAR_MODEL: single choice column. Suggested options for this example are: Mondeo - Orion - Taurus - Escort - Evos<br>
+TOYOTA_CAR_MODEL: single choice column. Suggested options for this example are: Yaris - Prius - Avensis - Corolla - Supra<br>
+CAR_MODEL: calculated column. Make sure that you create it after FORD_CAR_MODEL and TOYOTA_CAR_MODEL. This is a very important column because it's supposed to read the Ford or Toyota card models choices in a reliable way. What's the formula we should add for this calculated column? Keep scrolling below before saving 👇
+
+## Calculated column formula
+When you create a calculated column, add the following formula: =IF([CAR_BRAND]="Ford";FORD_CAR_MODEL;IF([CAR_BRAND]="Toyota";TOYOTA_CAR_MODEL;IF([CAR_BRAND]="";"")))<br><br><br>
+
+Create a new list view and make it as default. Drago and drop the column headers sorting them according to the image below:
+(INSERIRE IMMAGINE DI ESEMPIO)
+
+JSON CODE: Copy the JSON code available here (INSERIRE LINK)<br>
+
+LIST VIEW FORMATTING: Paste the JSON code into the view formatting box (Advanced formatting mode) 
+(INSERIRE IMMAGINE DI ESEMPIO)
+
+Here is the final result.
+(INSERIRE IMMAGINE DI ESEMPIO)<br>
+
+## Specify conditional formula to show or hide columns
+Since we are using rowFormatter along with inline editing, users wouldn't need to use a list form, except for item creation. Therefore, we can make the CAR_USER field visible in a form and hide permanently all the other fields. To make this work, we can add a conditional formula, which result will be always false:<br>
+
+=if([$CAR_BRAND] == '', 'false', 'false')
+
+## Use an empty character to hide column headers if not required.
+You may have noticed that all columns headers are still visibile in our custom view. Since FORD_CAR_MODEL and TOYOTA_CAR_MODEL work as data source to be read by a calculated column (CAR_MODEL), then they can be "hidden" by renaming them with a fully supported Unicode empty character. Emptycharacter website provides some examples and the we could use is the "Em Quad" to rename FORD_CAR_BRAND and TOYOTA_CAR_BRAND column headers and making them as if they were "empty".
+
+## Solution breakdown
+Here is a visual description of the user interface:
+(INSERIRE IMMAGINE)
+
+## What's the logic behind this solution to get a dependent dropdown menù?
+Let's step back and focus on what we just implemented. This sample solution and its dependency mechanism of drop-down menù relies on 4 main features offered by Microsoft Lists:<br><br>
+1) Row formatting: we can use the rowFormatter element to define a totally custom layout of field values inside a row using the same syntax used in Column Formatting. In other words, we can completely build from scratch a Microsoft Lists row, deciding what to display or not, including styling! This feature is very useful, since there may be column that shouldn't be visible or accessible by other users. In fact, the FORD_CAR_MODEL and TOYOTA_CAR_MODEL columns play the role of the options we can select through their respective drop-down menù. The rowFormatter allows us to display the values of these two columns, through their respective boxes....<br>
+2) ... but we don't want to display both of them. So we need to implement a conditional display through JSON formatting: FORD_CAR_MODEL and TOYOTA_CAR_MODEL boxes containing their respective values are displayed conditionally, based on the CAR_BRAND previously selected (Ford or Toyota). Here is the dependency magic! Nothing less and nothing more.<br>
+3) Inline Editing: together with rowFormatter, this feature allows users to select the options from drop-down menùs without leaving the current user interface. In other words, this allows the users to edit items "in-place", within our custom view built with rowFormatter, without navigating away to a item edit form.<br>
+4) Calculated column: you're probably wondering why we used a calculated column if we already have all the needed columns. Well, you're right but the problem comes up when we want to use other OOTB features, such as list sorting, filtering and so forth. If we used FORD_CAR_MODEL and TOYOTA_CAR_MODEL to perform such operations, the items resulting from these operations wouldn't be consistent, especially if we wanted to export our list to Excel. Therefore, we need a calculated column to contain the last car model selected by a users, with 100% reliability.
