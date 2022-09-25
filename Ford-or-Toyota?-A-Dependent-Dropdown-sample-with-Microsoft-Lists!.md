@@ -62,7 +62,8 @@ You may have noticed that all columns headers are still visibile in our custom v
 
 ## 🧱 Solution breakdown
 Here is a visual description of the user interface:
-(INSERIRE IMMAGINE)
+
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Solution-Breakdown.png" width="80%">
 
 ## ❓ What's the logic behind this solution to get a dependent dropdown menù?
 Let's step back and focus on what we just implemented. This sample solution and its dependency mechanism of drop-down menù relies on 4 main features offered by Microsoft Lists:<br><br>
