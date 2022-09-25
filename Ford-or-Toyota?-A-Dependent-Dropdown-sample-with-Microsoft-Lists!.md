@@ -1,4 +1,6 @@
-<img src="https://github.com/Fedes365/Communication-Materials/blob/main/Cascading%20Dropdown/Cascading.gif"  width="700">
+<p align="center">
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Dependent%20Drop-Down.png"  width="700">
+</p>
 
 When it comes to tracking data, sooner or later users may need to implement and use a sorting of the available options, depending if one or more conditions are met or not somewhere else. This mechanism is supported for instance by Microsoft Forms thanks to its <a href="https://support.microsoft.com/en-us/office/use-branching-logic-in-microsoft-forms-16634fda-eddb-44da-856d-6a8213f0d8bb">branching logic</a> or by Microsoft Excel as explained <a href="https://www.youtube.com/watch?v=vh2jdOQ5VLs">here</a> and <a href="https://www.youtube.com/watch?v=7mo4COng7Sg">here</a>.<br>
 Now it's Microsoft Lists turn and thanks to some JSON formatting features we can track data and select them conditionally, based on previous choices.
