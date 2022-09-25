@@ -38,7 +38,7 @@ When you create a calculated column, add the following formula:
 
 **4) COLUMN HEADERS POSITION:** Drag and drop the column headers sorting them according to the image below:
 
-<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Drag-Drop.gif" width="70%"><br><br>
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Drag-Drop.gif" width="90%"><br><br>
 
 **5) JSON CODE:** Copy the JSON code available here (INSERIRE LINK)<br><br>
 
