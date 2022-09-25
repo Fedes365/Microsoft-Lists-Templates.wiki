@@ -53,10 +53,12 @@ When you create a calculated column, add the following formula:
 ## 💡 Specify conditional formula to show or hide columns
 Since we are using rowFormatter along with inline editing, users wouldn't need to use a list form, except for item creation. Therefore, we can make the CAR_USER field visible in a form and hide permanently all the other fields. To make this work, we can add a conditional formula, which result will be always false:<br>
 
-=if([$CAR_BRAND] == '', 'false', 'false')
+`=if([$CAR_BRAND] == '', 'false', 'false')`
 
 ## 💡 Use an empty character to hide column headers if not required
 You may have noticed that all columns headers are still visibile in our custom view. Since FORD_CAR_MODEL and TOYOTA_CAR_MODEL work as data source to be read by a calculated column (CAR_MODEL), then they can be "hidden" by renaming them with a fully supported Unicode empty character. Emptycharacter website provides some examples and the we could use is the "Em Quad" to rename FORD_CAR_BRAND and TOYOTA_CAR_BRAND column headers and making them as if they were "empty".
+
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Before-After.png"><br><br>
 
 ## 🧱 Solution breakdown
 Here is a visual description of the user interface:
