@@ -23,7 +23,7 @@ Let's say that we want to track data of a car fleet in our organization. To make
 | **TOYOTA_CAR_MODEL** | Single choice column. Suggested options for this example are: **Yaris** - **Prius** - **Avensis** - **Corolla** - **Supra** |
 | **CAR_MODEL** | Calculated column. Make sure that you create it after FORD_CAR_MODEL and TOYOTA_CAR_MODEL. This is a very important column because it's supposed to read the Ford or Toyota card models choices in a reliable way. What's the formula we should add for this calculated column? Keep scrolling below **before saving** 👇 |
 
-
+<br>
 
 **2) Formula for CAR_MODEL calculated column**
 When you create a calculated column, add the following formula:
