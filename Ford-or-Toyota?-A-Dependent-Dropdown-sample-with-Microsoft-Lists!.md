@@ -30,7 +30,7 @@ When you create a calculated column, add the following formula:
 
 `=IF([CAR_BRAND]="Ford";FORD_CAR_MODEL;IF([CAR_BRAND]="Toyota";TOYOTA_CAR_MODEL;IF([CAR_BRAND]="";"")))`
 
-⚠️**Warning:** the **IF** function name depend on your site language. In case of English/USA it's **IF** for sure, but in other cases it will be different.
+⚠️**Warning:** the **IF** function name depend on your site language. In case of English/USA it's **IF** for sure, but in other cases it will be different. Check this [support guide](https://support.microsoft.com/en-us/office/examples-of-common-formulas-in-lists-d81f5f21-2b4e-45ce-b170-bf7ebf6988b3) if you need info about.<br><br>
 
 **3) NEW LIST VIEW CREATION:** Create a new list view and make it as default. Drago and drop the column headers sorting them according to the image below:
 (INSERIRE IMMAGINE DI ESEMPIO)<br><br>
@@ -59,7 +59,7 @@ Here is a visual description of the user interface:
 Let's step back and focus on what we just implemented. This sample solution and its dependency mechanism of drop-down menù relies on 4 main features offered by Microsoft Lists:<br><br>
 **1) Row formatting:** we can use the rowFormatter element to define a totally custom layout of field values inside a row using the same syntax used in Column Formatting. In other words, we can completely build from scratch a Microsoft Lists row, deciding what to display or not, including styling! This feature is very useful, since there may be column that shouldn't be visible or accessible by other users. In fact, the FORD_CAR_MODEL and TOYOTA_CAR_MODEL columns play the role of the options we can select through their respective drop-down menù. The rowFormatter allows us to display the values of these two columns, through their respective boxes....
 
-2) ... but we don't want to display both of them. So we need to implement a conditional display through JSON formatting: FORD_CAR_MODEL and TOYOTA_CAR_MODEL boxes containing their respective values are displayed conditionally, based on the CAR_BRAND previously selected (Ford or Toyota). Here is the dependency magic! Nothing less and nothing more.
+**2) Conditional JSON formatting:** we can implement a conditional display through JSON formatting: FORD_CAR_MODEL and TOYOTA_CAR_MODEL boxes containing their respective values are displayed **conditionally**, based on the CAR_BRAND previously selected (Ford or Toyota). **Here is the dependency magic!** Nothing less and nothing more.
 
 **3) Inline Editing:** together with rowFormatter, this feature allows users to select the options from drop-down menùs without leaving the current user interface. In other words, this allows the users to edit items "in-place", within our custom view built with rowFormatter, without navigating away to a item edit form.
 
