@@ -7,7 +7,7 @@ Now it's Microsoft Lists turn and thanks to some **JSON formatting features** we
 
 Here is a basic step-by-step tutorial to create our first **dependent drop-down menù**.
 
-## Use case example description
+## 📑 Use case example description
 
 Let's say that we want to track data of a car fleet in our organization. To make it simple, let's say that currently our organization manages cars coming only from two brands: **Ford** and **Toyota**. For each item created in Microsoft Lists, we want to select one of these two **car brand** from a drop-down menù and select a corresponding **car model** from another drop-down menù. The available car models options must be shown in just **one drop-down menù**, according to the brand we have previously selected.
 
