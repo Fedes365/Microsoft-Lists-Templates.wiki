@@ -34,7 +34,7 @@ When you create a calculated column, add the following formula:
 
 **3) NEW LIST VIEW CREATION:** Create a new list view and make it as default. Drago and drop the column headers sorting them according to the image below:
 
-<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Create-List-View.png" width="80">
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Create-List-View.png" width="60%">
 
 **4) JSON CODE:** Copy the JSON code available here (INSERIRE LINK)<br><br>
 
