@@ -56,7 +56,7 @@ Since we are using rowFormatter along with inline editing, users wouldn't need t
 `=if([$CAR_BRAND] == '', 'false', 'false')`
 
 ## 💡 Use an empty character to hide column headers if not required
-You may have noticed that all columns headers are still visibile in our custom view. Since FORD_CAR_MODEL and TOYOTA_CAR_MODEL work as data source to be read by a calculated column (CAR_MODEL), then they can be "hidden" by renaming them with a fully supported Unicode empty character. Emptycharacter website provides some examples and the we could use is the "Em Quad" to rename FORD_CAR_BRAND and TOYOTA_CAR_BRAND column headers and making them as if they were "empty".
+You may have noticed that all columns headers are still visibile in our custom view. Since `FORD_CAR_MODEL` and `TOYOTA_CAR_MODEL` work as data source to be read by `CAR_MODEL` calculated column, then they can be "hidden" by renaming them with a fully supported Unicode empty character. [Emptycharacter](https://emptycharacter.com/) website provides the Unicode with a "visual" preview and for this sample we could use the "Em Quad" character to rename `FORD_CAR_MODEL` and `TOYOTA_CAR_MODEL` column headers and make them "empty".
 
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Before-After.png" width="80%"><br><br>
 
