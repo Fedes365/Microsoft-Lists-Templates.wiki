@@ -38,7 +38,8 @@ When you create a calculated column, add the following formula:
 
 **4) JSON CODE:** Copy the JSON code available here (INSERIRE LINK)<br><br>
 
-**5) LIST VIEW FORMATTING:** Paste the JSON code into the view formatting box (Advanced formatting mode) 
+**5) LIST VIEW FORMATTING:** Paste the JSON code into the view formatting box (Advanced formatting mode):
+
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Paste-JSON.png" width="60%"><br><br>
 
 **6) FINAL RESULT SAMPLE:** Here is a sample of the final result you should get in Microsoft Teams after following the steps of this tutorial:Here is the final result.
