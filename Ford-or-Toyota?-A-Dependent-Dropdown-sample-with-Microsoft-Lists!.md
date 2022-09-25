@@ -46,8 +46,9 @@ When you create a calculated column, add the following formula:
 
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Paste-JSON.png" width="60%"><br><br>
 
-**7) FINAL RESULT SAMPLE:** Here is a sample of the final result you should get in Microsoft Teams after following the steps of this tutorial:Here is the final result.
-(INSERIRE IMMAGINE DI ESEMPIO)<br>
+**7) FINAL RESULT SAMPLE:** Here is a sample of the final result integrated into Microsoft Teams after following the steps of this tutorial:
+
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Dependent-Dropdown-Result.gif"><br><br>
 
 ## 💡 Specify conditional formula to show or hide columns
 Since we are using rowFormatter along with inline editing, users wouldn't need to use a list form, except for item creation. Therefore, we can make the CAR_USER field visible in a form and hide permanently all the other fields. To make this work, we can add a conditional formula, which result will be always false:<br>
