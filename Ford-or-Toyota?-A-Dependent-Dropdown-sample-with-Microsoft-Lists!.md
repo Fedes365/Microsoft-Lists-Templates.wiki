@@ -32,14 +32,14 @@ When you create a calculated column, add the following formula:
 
 ⚠️**Warning:** the **IF** function name depend on your site language. In case of English/USA it's **IF** for sure, but in other cases it will be different. Check this [support guide](https://support.microsoft.com/en-us/office/examples-of-common-formulas-in-lists-d81f5f21-2b4e-45ce-b170-bf7ebf6988b3) if you need info about.<br><br>
 
-**3) NEW LIST VIEW CREATION:** Create a new list view and make it as default. Drago and drop the column headers sorting them according to the image below:
+**3) NEW LIST VIEW CREATION:** Create a new list view and make it as default. Drag and drop the column headers sorting them according to the image below:
 
-<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Create-List-View.png" width="60%">
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Create-List-View.png" width="60%"><br><br>
 
 **4) JSON CODE:** Copy the JSON code available here (INSERIRE LINK)<br><br>
 
 **5) LIST VIEW FORMATTING:** Paste the JSON code into the view formatting box (Advanced formatting mode) 
-(INSERIRE IMMAGINE DI ESEMPIO)<br><br>
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Paste-JSON.png" width="60%"><br><br>
 
 **6) FINAL RESULT SAMPLE:** Here is a sample of the final result you should get in Microsoft Teams after following the steps of this tutorial:Here is the final result.
 (INSERIRE IMMAGINE DI ESEMPIO)<br>
