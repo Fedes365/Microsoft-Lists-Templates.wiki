@@ -51,7 +51,7 @@ When you create a calculated column, add the following formula:
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Dependent-Dropdown-Result.gif"><br><br>
 
 ## 💡 Specify conditional formula to show or hide columns
-Since we are using rowFormatter along with inline editing, users wouldn't need to use a list form, except for item creation. Therefore, we can make the CAR_USER field visible in a form and hide permanently all the other fields. To make this work, we can add a conditional formula, which result will be always false:<br>
+Since we are using rowFormatter along with inline editing, users wouldn't need to use a list form, except for item creation. Therefore, we can make the CAR_USER field visible in a form and hide permanently all the other fields. To make this work, we can add a [conditional formula](https://learn.microsoft.com/en-us/sharepoint/dev/declarative-customization/list-form-conditional-show-hide#specify-conditional-formula-to-show-or-hide-columns), which result will be always false:<br>
 
 `=if([$CAR_BRAND] == '', 'false', 'false')`
 
