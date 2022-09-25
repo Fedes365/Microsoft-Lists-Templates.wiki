@@ -71,10 +71,10 @@ Let's step back and focus on what we just implemented. This sample solution and 
 
 **2) Conditional JSON formatting:** we can implement a conditional display through JSON formatting: `FORD_CAR_MODEL` and `TOYOTA_CAR_MODEL` boxes containing their respective values are displayed **conditionally**, based on the `CAR_BRAND` previously selected (Ford or Toyota). **Here is the dependency magic!** Nothing less and nothing more.
 
-<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Conditional-Display.png" width="80%">
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Conditional-Display.png" width="80%"><br><br>
 
 **3) Inline Editing:** together with rowFormatter, this feature allows users to select the options from drop-down menùs without leaving the current user interface. In other words, this allows the users to edit items "in-place", within our custom view built with rowFormatter, without navigating away to a item edit form.
 
-<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Inline-Editing.gif" width="80%">
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Inline-Editing.gif" width="80%"><br><br>
 
 **4) Calculated column:** you're probably wondering why we used a calculated column if we already have all the needed columns. Well, you're right but the problem comes up when we want to use other OOTB features, such as list sorting, filtering and so forth. If we used FORD_CAR_MODEL and TOYOTA_CAR_MODEL to perform such operations, the items resulting from these operations wouldn't be consistent, especially if we wanted to export our list to Excel. Therefore, we need a calculated column to contain the last car model selected by a users, with 100% reliability.
