@@ -40,7 +40,7 @@ When you create a calculated column, add the following formula:
 
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Drag-Drop.gif" width="90%"><br><br>
 
-**5) JSON CODE:** Copy the JSON code available here (INSERIRE LINK)<br><br>
+**5) JSON CODE:** Copy the JSON code available [HERE](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Dependent-Dropdown-View.json).<br><br>
 
 **6) LIST VIEW FORMATTING:** Paste the JSON code into the view formatting box (Advanced formatting mode):
 
