@@ -65,7 +65,7 @@ Here is a visual description of the user interface:
 
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Solution-Breakdown.png" width="80%">
 
-## ❓ What's the logic behind this solution to get a dependent dropdown menù?
+## ❓ What's the logic behind this solution to get a dependent drop-down menù?
 Let's step back and focus on what we just implemented. This sample solution and its dependency mechanism of drop-down menù relies on 4 main features offered by Microsoft Lists:<br><br>
 **1) Row formatting:** we can use the rowFormatter element to define a totally custom layout of field values inside a row using the same syntax used in Column Formatting. In other words, we can completely build from scratch a Microsoft Lists row, deciding what to display or not, including styling! This feature is very useful, since there may be column that shouldn't be visible or accessible by other users. In fact, the `FORD_CAR_MODEL` and `TOYOTA_CAR_MODEL` columns play the role of the options we can select through their respective drop-down menù. The rowFormatter allows us to display the values of these two columns, through their respective boxes.
 
