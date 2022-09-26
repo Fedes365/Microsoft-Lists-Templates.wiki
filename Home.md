@@ -16,7 +16,7 @@
 </p>
 <br>
 <p align="center">
-<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Star-Rating:-a-new-way-to-rate-documents-and-info-with-Microsoft-Lists"><img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Star-Rating-Card.svg" width="25%" height="25%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://about:blank"><img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Cascading-Card.svg" width="25%" height="25%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://about:blank"><img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Question-Card.svg" width="25%" height="25%"></a>
+<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Star-Rating:-a-new-way-to-rate-documents-and-info-with-Microsoft-Lists"><img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Star-Rating-Card.svg" width="25%" height="25%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Ford-or-Toyota%3F-A-Dependent-drop-down-men%C3%B9-with-Microsoft-Lists"><img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-Card.svg" width="25%" height="25%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://about:blank"><img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Question-Card.svg" width="25%" height="25%"></a>
 </p>
 <br>
 <br>
