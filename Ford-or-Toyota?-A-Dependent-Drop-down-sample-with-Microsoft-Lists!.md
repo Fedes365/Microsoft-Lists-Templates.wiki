@@ -9,14 +9,14 @@ Here is a basic step-by-step tutorial to create our first **dependent drop-down 
 
 ## 📑 Use case example description
 
-Let's say that we want to track data of a car fleet in our organization. To make it simple, let's say that currently our organization manages cars coming only from two brands: **Ford** and **Toyota**. For each item created in Microsoft Lists, we want to select one of these two **car brand** from a drop-down menù and select a corresponding **car model** from another drop-down menù. The available car models options must be shown in just **one drop-down menù**, according to the brand we have previously selected.
+Let's say that we want to track data of a car fleet in our organization. To make it simple, let's say that our organization manages some car models coming only from two brands: **Ford** and **Toyota**. For each item created in Microsoft Lists, we want to select one of these two **car brand** from a drop-down menù and select a corresponding **car model** from another drop-down menù. The available car models options must be shown in just **one drop-down menù**, according to the brand we have previously selected.
 
 ## 🚀 How to
-**1) LIST CREATION:** Let's create a new list from scratch with the following columns, including its exact names:
+**1) LIST CREATION:** Let's create a new list from scratch with the following columns, including its **exact names**:
 
 | **COLUMN NAME** | **COLUMN TYPE** |
 |:-----------------|-----------------|
-| **Title** | it's the default single line of text column. You can make it not mandatory through the advanced list settings. |
+| **Title** | It's the default single line of text column. You can make it not mandatory through the advanced list settings, since it's not necessary for this tutorial. |
 | **CAR_USER** | People column. You can setup single or multiple choice. |
 | **CAR_BRAND** | Single choice column. Setup the following options: **Ford** and **Toyota** |
 | **FORD_CAR_MODEL** | Single choice column. Suggested options for this example are: **Mondeo** - **Orion** - **Taurus** - **Escort** - **Evos** |
@@ -30,7 +30,7 @@ When you create a calculated column, add the following formula:
 
 `=IF([CAR_BRAND]="Ford";FORD_CAR_MODEL;IF([CAR_BRAND]="Toyota";TOYOTA_CAR_MODEL;IF([CAR_BRAND]="";"")))`
 
-⚠️**Warning:** the **IF** function name depend on your site language. In case of English/USA it's **IF** for sure, but in other cases it will be different. Check this [support guide](https://support.microsoft.com/en-us/office/examples-of-common-formulas-in-lists-d81f5f21-2b4e-45ce-b170-bf7ebf6988b3) if you need info about.<br><br>
+⚠️**Warning:** the **IF** function name depends on **your site language**. In case of English/USA the function name will be **IF** for sure, but in other cases it will be different. Check this [support guide](https://support.microsoft.com/en-us/office/examples-of-common-formulas-in-lists-d81f5f21-2b4e-45ce-b170-bf7ebf6988b3) if you need more info about.<br><br>
 
 **3) NEW LIST VIEW CREATION:** Create a new list view and make it as default.
 
