@@ -28,7 +28,7 @@ Let's say that we want to track data of a car fleet in our organization. To make
 **2) Formula for CAR_MODEL calculated column**
 When you create a calculated column, add the following formula:
 
-`=IF([CAR_BRAND]="Ford";FORD_CAR_MODEL;IF([CAR_BRAND]="Toyota";TOYOTA_CAR_MODEL;IF([CAR_BRAND]="";"")))`
+`=IF([CAR_BRAND]="Ford",FORD_CAR_MODEL,IF([CAR_BRAND]="Toyota",TOYOTA_CAR_MODEL,IF([CAR_BRAND]="","")))`
 
 ⚠️**Warning:** the **IF** function name depends on **your site language**. In case of English/USA the function name will be **IF** for sure, but in other cases it will be different. Check this [support guide](https://support.microsoft.com/en-us/office/examples-of-common-formulas-in-lists-d81f5f21-2b4e-45ce-b170-bf7ebf6988b3) if you need more info about.<br><br>
 
