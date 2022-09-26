@@ -18,7 +18,7 @@ Let's say that we want to track data of a car fleet in our organization. To make
 |:-----------------|-----------------|
 | **Title** | It's the default single line of text column. You can make it not mandatory through the advanced list settings, since it's not necessary for this tutorial. |
 | **CAR_USER** | People column. You can setup single or multiple choice. |
-| **CAR_BRAND** | Single choice column. Setup the following options: **Ford** and **Toyota** |
+| **CAR_BRAND** | Single choice column. Since there are only 2 options, a radio button style is recommended. Setup the following options: **Ford** and **Toyota** |
 | **FORD_CAR_MODEL** | Single choice column. Suggested options for this example are: **Mondeo** - **Orion** - **Taurus** - **Escort** - **Evos** |
 | **TOYOTA_CAR_MODEL** | Single choice column. Suggested options for this example are: **Yaris** - **Prius** - **Avensis** - **Corolla** - **Supra** |
 | **CAR_MODEL** | Calculated column. Make sure that you create it after FORD_CAR_MODEL and TOYOTA_CAR_MODEL. This is a very important column because it's supposed to read the Ford or Toyota card models choices in a reliable way. What's the formula we should add for this calculated column? Keep scrolling below **before saving** 👇 |
