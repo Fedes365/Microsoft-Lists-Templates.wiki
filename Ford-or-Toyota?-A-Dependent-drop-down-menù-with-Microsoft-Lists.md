@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/Fedes365/Microsoft-Lists-Hub/wiki"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Back-Button.svg" width="15%" height="15%">
+<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Back-Button.svg" width="15%" height="15%">
 </p>
 
 When it comes to tracking data, sooner or later users may need to **display dinamically** the available options in a drop-down menù, depending if one or more conditions are met or not somewhere else. This mechanism is supported for instance by Microsoft Forms thanks to its <a href="https://support.microsoft.com/en-us/office/use-branching-logic-in-microsoft-forms-16634fda-eddb-44da-856d-6a8213f0d8bb">branching logic</a> or by Microsoft Excel as explained <a href="https://www.youtube.com/watch?v=vh2jdOQ5VLs">here</a> and <a href="https://www.youtube.com/watch?v=7mo4COng7Sg">here</a>.<br>
@@ -86,7 +86,7 @@ Let's step back and focus on what we've just implemented. This sample solution a
 ***
 
 <p align="center">
-<a href="https://github.com/Fedes365/Microsoft-Lists-Hub/wiki"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Back-Button.svg" width="15%" height="15%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki#select-a-tutorial-from-the-cards-below-to-learn-more-about-microsoft-lists-json-formatting"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Top-Button.svg" width="15%" height="15%"></a>
+<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Back-Button.svg" width="15%" height="15%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Ford-or-Toyota%3F-A-Dependent-drop-down-men%C3%B9-with-Microsoft-Lists#-use-case-example-description"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Top-Button.svg" width="15%" height="15%"></a>
 </p>
 <br>
 <br>
