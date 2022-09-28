@@ -2,6 +2,10 @@
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Dependent%20Drop-Down.png"  width="700">
 </p>
 
+<p align="center">
+<a href="https://github.com/Fedes365/Microsoft-Lists-Hub/wiki"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Back-Button.svg" width="15%" height="15%">
+</p>
+
 When it comes to tracking data, sooner or later users may need to **display dinamically** the available options in a drop-down menù, depending if one or more conditions are met or not somewhere else. This mechanism is supported for instance by Microsoft Forms thanks to its <a href="https://support.microsoft.com/en-us/office/use-branching-logic-in-microsoft-forms-16634fda-eddb-44da-856d-6a8213f0d8bb">branching logic</a> or by Microsoft Excel as explained <a href="https://www.youtube.com/watch?v=vh2jdOQ5VLs">here</a> and <a href="https://www.youtube.com/watch?v=7mo4COng7Sg">here</a>.<br>
 Now it's Microsoft Lists turn and thanks to some **JSON formatting features** we can track data and use drop-down menù conditionally, based on previous choices.
 
@@ -78,3 +82,11 @@ Let's step back and focus on what we've just implemented. This sample solution a
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Inline-Editing.gif" width="80%"><br><br>
 
 **4) Calculated column:** you're probably wondering why we used a calculated column if we already have all the needed columns. Well, you're right but the problem comes up when we want to use other OOTB features, such as list sorting, filtering and so forth. If we used `FORD_CAR_MODEL` and `TOYOTA_CAR_MODEL` to perform such operations, the items resulting from these operations wouldn't be consistent, especially if we wanted to export our list to Excel. Therefore, we need a calculated column to contain the **last car model selected** by a users, with 100% reliability.
+
+***
+
+<p align="center">
+<a href="https://github.com/Fedes365/Microsoft-Lists-Hub/wiki"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Back-Button.svg" width="15%" height="15%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki#select-a-tutorial-from-the-cards-below-to-learn-more-about-microsoft-lists-json-formatting"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Top-Button.svg" width="15%" height="15%"></a>
+</p>
+<br>
+<br>
