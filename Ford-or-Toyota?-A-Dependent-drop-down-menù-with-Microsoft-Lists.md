@@ -29,7 +29,7 @@ Let's say that we want to track data of a car fleet in our organization. To make
 
 <br>
 
-**2) Formula for CAR_MODEL calculated column**
+**2) Formula for CAR_MODEL calculated column** - 
 When you create a calculated column, add the following formula:
 
 `=IF([CAR_BRAND]="Ford",FORD_CAR_MODEL,IF([CAR_BRAND]="Toyota",TOYOTA_CAR_MODEL,IF([CAR_BRAND]="","")))`
