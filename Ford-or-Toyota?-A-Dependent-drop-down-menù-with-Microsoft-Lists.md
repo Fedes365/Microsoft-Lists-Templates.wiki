@@ -77,7 +77,7 @@ Let's step back and focus on what we've just implemented. This sample solution a
 
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Conditional-Display.png" width="80%"><br><br>
 
-**3) Inline Editing:** together with rowFormatter, this feature allows users to select the options from drop-down menùs without leaving the current user interface. In other words, this allows the users to edit items "in-place", within our custom view built with rowFormatter, without navigating away to a item edit form.
+**3) Inline Editing:** together with rowFormatter, [this feature](https://learn.microsoft.com/en-us/sharepoint/dev/declarative-customization/formatting-advanced#inline-editing) allows users to select the options from drop-down menùs without leaving the current user interface. In other words, this allows the users to edit items "in-place", within our custom view built with rowFormatter, without navigating away to a item edit form.
 
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Inline-Editing.gif" width="80%"><br><br>
 
