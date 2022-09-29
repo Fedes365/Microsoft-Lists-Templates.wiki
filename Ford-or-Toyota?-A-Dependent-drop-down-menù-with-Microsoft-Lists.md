@@ -6,7 +6,7 @@
 <a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Back-Button.svg" width="15%" height="15%">
 </p>
 
-When it comes to tracking data, sooner or later users may need to **display dinamically** the available options in a drop-down menù, depending if one or more conditions are met or not somewhere else. This mechanism is supported for instance by Microsoft Forms thanks to its <a href="https://support.microsoft.com/en-us/office/use-branching-logic-in-microsoft-forms-16634fda-eddb-44da-856d-6a8213f0d8bb">branching logic</a> or by Microsoft Excel as explained <a href="https://www.youtube.com/watch?v=vh2jdOQ5VLs">here</a> and <a href="https://www.youtube.com/watch?v=7mo4COng7Sg">here</a>.<br>
+When it comes to tracking data, sooner or later users may need to **display dinamically** the available options in a drop-down menù, depending if one or more conditions are met or not somewhere else. This mechanism is supported for instance by Microsoft Excel as explained <a href="https://www.youtube.com/watch?v=vh2jdOQ5VLs">here</a> and <a href="https://www.youtube.com/watch?v=7mo4COng7Sg">here</a>.<br>
 Now it's Microsoft Lists turn and thanks to some **JSON formatting features** we can track data and use drop-down menù conditionally, based on previous choices.
 
 Here is a basic step-by-step tutorial to create our first **dependent drop-down menù**.
