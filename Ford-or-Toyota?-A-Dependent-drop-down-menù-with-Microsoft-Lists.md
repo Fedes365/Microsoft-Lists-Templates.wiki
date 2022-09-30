@@ -25,7 +25,7 @@ Let's say that we want to track data of a car fleet in our organization. To make
 | **CAR_BRAND** | Single choice column. Since there are only 2 options, a radio button style is recommended. Setup the following options: **Ford** and **Toyota** |
 | **FORD_CAR_MODEL** | Single choice column. Suggested options for this example are: **Mondeo** - **Orion** - **Taurus** - **Escort** - **Evos** |
 | **TOYOTA_CAR_MODEL** | Single choice column. Suggested options for this example are: **Yaris** - **Prius** - **Avensis** - **Corolla** - **Supra** |
-| **CAR_MODEL** | Calculated column. Make sure that you create it after FORD_CAR_MODEL and TOYOTA_CAR_MODEL. This is a very important column because it's supposed to read the Ford or Toyota card models choices in a reliable way. What's the formula we should add for this calculated column? Keep scrolling below **before saving** 👇 |
+| **CAR_MODEL** | Calculated column. Make sure that you create it after `FORD_CAR_MODEL` and `TOYOTA_CAR_MODEL`. This is a very important column because it's supposed to read the Ford or Toyota card models choices in a reliable way. What's the formula we should add for this calculated column? Keep scrolling below **before saving** 👇 |
 
 <br>
 
@@ -55,7 +55,7 @@ When you create a calculated column, add the following formula:
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Dependent-DropDown/Dependent-Dropdown-Result.gif"><br><br>
 
 ## 💡 Specify conditional formula to show or hide columns
-Since we are using rowFormatter along with inline editing, users wouldn't need to use a list form, except for item creation. Therefore, we can make the CAR_USER field visible in a form and hide permanently all the other fields. To make this work, we can add a [conditional formula](https://learn.microsoft.com/en-us/sharepoint/dev/declarative-customization/list-form-conditional-show-hide#specify-conditional-formula-to-show-or-hide-columns), which result will be always false:<br>
+Since we are using rowFormatter along with inline editing, users wouldn't need to use a list form, except for item creation. Therefore, we can make the `CAR_USER` field visible in a form and hide permanently all the other fields. To make this work, we can add a [conditional formula](https://learn.microsoft.com/en-us/sharepoint/dev/declarative-customization/list-form-conditional-show-hide#specify-conditional-formula-to-show-or-hide-columns), which result will be always false. For example, if we wanted to hide the `CAR_BRAND` field from a list form, the formula would be:<br>
 
 `=if([$CAR_BRAND] == '', 'false', 'false')`
 
