@@ -7,7 +7,7 @@
 </p>
 
 When it comes to tracking data, sooner or later users may need to **display dynamically** the available options in a drop-down menù, depending if one or more conditions are met or not somewhere else. This mechanism is supported for instance by Microsoft Excel as explained <a href="https://www.youtube.com/watch?v=vh2jdOQ5VLs">here</a> and <a href="https://www.youtube.com/watch?v=7mo4COng7Sg">here</a>.<br>
-Now it's Microsoft Lists turn and thanks to some **JSON formatting features** we can track data and use drop-down menù conditionally, based on previous choices.
+Now it's Microsoft Lists turn and thanks to some **JSON formatting features** we can track data and use a drop-down menù conditionally, based on previous choices.
 
 Here is a basic step-by-step tutorial to create our first **dependent drop-down menù**.
 
