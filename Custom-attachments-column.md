@@ -56,7 +56,7 @@ Let's say that we have already an existent list with some items and attachments 
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/List-URL.png)
 
-**4) POWER AUTOMATE FLOW:**
+### POWER AUTOMATE FLOW
 This additional tutorial will help you create a flow to get the attachments when added to a record. This process **is mandatory**, given that it writes into the custom attachment column previously created and the custom JSON code translates it to clickable labels.
 
 ### HOW IT WORKS
