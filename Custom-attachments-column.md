@@ -31,6 +31,9 @@ After applying the custom JSON code, the OOTB Attachments column should have a n
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/New-Attachments-Icon.png" width="60%" height="60%">
 </p>
 
+
+***
+
 ### Create a new custom Attachments column
 
 Thanks to the new split operator of JSON custom formatting and a Power Automate flow, we can change the user interface and thus the corresponding user experience for attachments in Microsoft Lists. Here are the steps required, including the Power Automate flow:
