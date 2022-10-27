@@ -13,3 +13,9 @@ Since SharePoint classic experience, attachments have always been under debate a
 </p>
 
 A lot of things have changed since then. Microsoft Lists is increasingly packed with great new features and the new **split operator** makes possible to implement a better user experience, when it comes to use attachments in a list.
+
+### Change the OOTB attachments icon
+The easiest way to improve the OOTB icon visibility is to replace it with a new one. To make this work, we'll have to insert a custom JSON code into the formatting box of the attachments column. Since the attachments column is not listed among the other columns (such as _Modified_, _Created_ and so on) , here is a trick: in the list settings, click on any column name, for example "Modified" and on the address bar replace what's after **&Field=** with Attachments. See the sample image below 👇
+
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/Modified-Column.png)
+
