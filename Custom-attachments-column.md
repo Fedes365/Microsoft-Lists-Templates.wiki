@@ -45,4 +45,7 @@ Let's say that we have already an existent list with some items and attachments 
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/Column-Formatting.png" width="50%" height="50%">
 <br>
 <br>
+**3) LIST NAME REPLACEMENT:** go to line number 74 of the JSON code and replace the dummy text with your real list name, as shown in the image below:
+
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/Replace-List-Name.png)
 
