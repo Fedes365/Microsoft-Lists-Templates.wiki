@@ -56,3 +56,5 @@ Let's say that we have already an existent list with some items and attachments 
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/List-URL.png)
 
+**4) POWER AUTOMATE FLOW:**
+
