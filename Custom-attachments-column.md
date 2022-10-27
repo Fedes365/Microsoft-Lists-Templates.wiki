@@ -57,4 +57,22 @@ Let's say that we have already an existent list with some items and attachments 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/List-URL.png)
 
 **4) POWER AUTOMATE FLOW:**
+This additional tutorial will help you create a flow to get the attachments when added to a record. This process **is mandatory**, given that it writes into the custom attachment column previously created and the custom JSON code translates it to clickable labels.
+
+### HOW IT WORKS
+A Power Automate flow uses a service account (or a personal account not meant for actual use of this solution) to check if one or more attachments are added to an item. This flow is triggered every time a new item is created or modified by other users.
+
+Here is an overview of the Power Automate flow:
+
+### HOW TO AVOID INFINITE LOOPS
+At this point you may have noticed something weird: if a Power Automate account updates an item with all its attachments labels, then the trigger will run again, given that the item has been modified. This behaviour would lead to an infinite loop, where this flow would run again... again... and again just because the service account is doing what we setup!
+
+How to prevent this unwanted behaviour?
+
+As explained in a tutorial made by [Reza Dorrani](https://www.youtube.com/watch?v=oKN4_5o2NUA), you have to setup a trigger condition. In my example, the trigger condition checks if the item has been modified by a service account used to run the flow. If yes, the trigger condition will automatically stop the flow, then avoiding infinite loops.
+<br>
+<br>
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/Trigger-Condition.png" width="60%" height="60%">
+<br>
+<br>
 
