@@ -52,3 +52,7 @@ Let's say that we have already an existent list with some items and attachments 
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/Replace-List-Name.png)
 
+**⚠️ Warning:** the real list name is the one you can find in your browser address bar! Therefore, if you have created a list named "Contoso Products", then you have to copy the coded name in the address bar, that is:
+
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/List-URL.png)
+
