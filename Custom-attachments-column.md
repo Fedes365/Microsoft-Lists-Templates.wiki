@@ -22,10 +22,10 @@ The easiest way to improve the OOTB icon visibility is to replace it with a new 
 This workaround will allow us to open the OOTB Attachments column setting to paste a custom JSON code available HERE into the formatting box:
 
 <p align="center">
-<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/Attachments-Column-Formatting.png">
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/Attachments-Column-Formatting.png" width="80%" height="80%">
 </p>
 
-After applying this JSON code, the OOTB Attachments column should have a new icon (if one or more attachments are added to an item):
+After applying the custom JSON code, the OOTB Attachments column should have a new icon displayed (if one or more attachments are added to an item):
 
 <p align="center">
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/New-Attachments-Icon.png" width="60%" height="60%">
