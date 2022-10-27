@@ -31,6 +31,18 @@ After applying the custom JSON code, the OOTB Attachments column should have a n
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/New-Attachments-Icon.png" width="60%" height="60%">
 </p>
 
-### Create a new advanced Attachments column
+### Create a new custom Attachments column
 
-Thanks to the new split operator of JSON custom formatting and a Power Automate flow, we can change the user interface and thus the corresponding user experience for attachments in Microsoft Lists.
+Thanks to the new split operator of JSON custom formatting and a Power Automate flow, we can change the user interface and thus the corresponding user experience for attachments in Microsoft Lists. Here are the steps required, including the Power Automate flow:
+
+Let's say that we have already an existent list with some items and attachments added to them.
+
+**1) COLUMN CREATION:** Go to your list and create a new multiple lines of text column and name it **LIST_ATTACHMENTS**
+
+**2) COLUMN FORMATTING:** Click the column name -> Column settings -> Format this column -> Switch to advanced mode. Copy the JSON code provided [here](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/Custom%20Attachments/Attachments-Custom-Formatting-Column.json) and paste it into the column formatting box as shown in the image below:
+<br>
+<br>
+<img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/Column-Formatting.png" width="50%" height="50%">
+<br>
+<br>
+
