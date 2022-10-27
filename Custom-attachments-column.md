@@ -19,7 +19,7 @@ The easiest way to improve the OOTB icon visibility is to replace it with a new 
 
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/Modified-Column.png)
 
-This workaround will allow us to open the OOTB Attachments column setting to paste a custom JSON code available HERE into the formatting box:
+This workaround will allow us to open the OOTB Attachments column settings to paste a custom JSON code **[available HERE](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/Custom%20Attachments/New-Attachments-Icon.json)** into its column formatting box:
 
 <p align="center">
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/Attachments-Column-Formatting.png" width="80%" height="80%">
