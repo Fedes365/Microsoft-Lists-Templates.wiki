@@ -39,7 +39,7 @@ Let's say that we have already an existent list with some items and attachments 
 
 **1) COLUMN CREATION:** Go to your list and create a new multiple lines of text column and name it **LIST_ATTACHMENTS**
 
-**2) COLUMN FORMATTING:** Click the column name -> Column settings -> Format this column -> Switch to advanced mode. Copy the JSON code provided [here](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/Custom%20Attachments/Attachments-Custom-Formatting-Column.json) and paste it into the column formatting box as shown in the image below:
+**2) COLUMN FORMATTING:** Click the column name -> Column settings -> Format this column -> Switch to advanced mode. Copy the JSON code provided [here](https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Templates/main/Custom%20Attachments/Custom-Formatting-Column.json) and paste it into the column formatting box as shown in the image below:
 <br>
 <br>
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/Column-Formatting.png" width="50%" height="50%">
