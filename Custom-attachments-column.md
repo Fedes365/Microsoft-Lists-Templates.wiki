@@ -63,6 +63,9 @@ This additional tutorial will help you create a flow to get the attachments when
 A Power Automate flow uses a service account (or a personal account not meant for actual use of this solution) to check if one or more attachments are added to an item. This flow is triggered every time a new item is created or modified by other users.
 
 Here is an overview of the Power Automate flow:
+<br>
+
+![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/Attachments-Flow-Desc.png)
 
 ### HOW TO AVOID INFINITE LOOPS
 At this point you may have noticed something weird: if a Power Automate account updates an item with all its attachments labels, then the trigger will run again, given that the item has been modified. This behaviour would lead to an infinite loop, where this flow would run again... again... and again just because the service account is doing what we setup!
