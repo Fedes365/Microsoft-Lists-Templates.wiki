@@ -79,4 +79,3 @@ As explained in a tutorial made by [Reza Dorrani](https://www.youtube.com/watch?
 <br>
 <br>
 ### <<WAIT A MINUTE! I FOLLOWED THIS TUTORIAL BUT I'M NOT SURE WHAT EXACTLY I'M DOING!>>
-Ok, let's take a step back to better focus on what we've done.
