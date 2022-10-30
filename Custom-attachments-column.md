@@ -78,5 +78,5 @@ As explained in a tutorial made by [Reza Dorrani](https://www.youtube.com/watch?
 <img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Custom%20Attachments/Trigger-Condition.png" width="60%" height="60%">
 <br>
 <br>
-### WHAT'S THE SPLIT OPERATOR AND HOW DOES IT WORK?
-You can find out more about the split operator in a [detailed article](https://michelcarlo.com/2022/09/10/two-approaches-to-replace-all-occurrences-of-a-value-in-a-string-using-sharepoint-list-formatting-replaceall-split-join/) written by [Michel Mendes](https://www.linkedin.com/in/michelcarlo) and an [amazing implementation](https://github.com/pnp/List-Formatting/tree/master/column-samples/number-zero-to-ten-rating) shared by [Tetsuya Kawahara](https://www.linkedin.com/in/tetsuya-kawahara-730498180).
+### <<HEY, WAIT A MINUTE... WHAT'S THE SPLIT OPERATOR AND HOW DOES IT WORK?>>
+💡 You can find out more about the split operator in a [detailed article](https://michelcarlo.com/2022/09/10/two-approaches-to-replace-all-occurrences-of-a-value-in-a-string-using-sharepoint-list-formatting-replaceall-split-join/) written by [Michel Mendes](https://www.linkedin.com/in/michelcarlo) and an [amazing implementation](https://github.com/pnp/List-Formatting/tree/master/column-samples/number-zero-to-ten-rating) shared by [Tetsuya Kawahara](https://www.linkedin.com/in/tetsuya-kawahara-730498180).
