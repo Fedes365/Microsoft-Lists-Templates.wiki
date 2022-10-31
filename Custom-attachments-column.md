@@ -77,7 +77,7 @@ As explained in a tutorial made by [Reza Dorrani](https://www.youtube.com/watch?
 <br>
 <br>
 ### <<HEY, WAIT A MINUTE... WHAT'S THE SPLIT OPERATOR AND HOW DOES IT WORK?>>
-💡 You can find out more about the split operator in a [detailed article](https://michelcarlo.com/2022/09/10/two-approaches-to-replace-all-occurrences-of-a-value-in-a-string-using-sharepoint-list-formatting-replaceall-split-join/) written by [Michel Mendes](https://www.linkedin.com/in/michelcarlo) and an [amazing implementation](https://github.com/pnp/List-Formatting/tree/master/column-samples/number-zero-to-ten-rating) shared by [Tetsuya Kawahara](https://www.linkedin.com/in/tetsuya-kawahara-730498180).
+💡 You can find out more about the split operator in a [detailed article](https://michelcarlo.com/2022/09/10/two-approaches-to-replace-all-occurrences-of-a-value-in-a-string-using-sharepoint-list-formatting-replaceall-split-join/) written by [**Michel Mendes**](https://www.linkedin.com/in/michelcarlo) and an [amazing implementation](https://github.com/pnp/List-Formatting/tree/master/column-samples/number-zero-to-ten-rating) shared by [**Tetsuya Kawahara**](https://www.linkedin.com/in/tetsuya-kawahara-730498180).
 
 <br>
 <br>
