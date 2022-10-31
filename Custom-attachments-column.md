@@ -36,9 +36,7 @@ After applying the custom JSON code, the OOTB Attachments column should have a n
 
 ### Create a new custom Attachments column
 
-Thanks to the new split operator of JSON custom formatting and a Power Automate flow, we can change the user interface and thus the corresponding user experience for attachments in Microsoft Lists. Here are the steps required, including the Power Automate flow:
-
-Let's say that we have already an existent list with some items and attachments added to them.
+Thanks to the new split operator of JSON custom formatting and a Power Automate flow, we can change the user interface and thus the corresponding user experience for attachments in Microsoft Lists. Here are the steps required, including the Power Automate flow. Let's say that we have already an existent list with some items and attachments added to them:
 
 **1) COLUMN CREATION:** Go to your list and create a new multiple lines of text column and name it **LIST_ATTACHMENTS**
 
