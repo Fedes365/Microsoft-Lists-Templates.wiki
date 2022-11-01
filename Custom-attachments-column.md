@@ -6,6 +6,7 @@
 <a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Back-Button.svg" width="15%" height="15%">
 </p>
 
+### THE ATTACHMENTS ICON: AN OLD STORY
 Since SharePoint classic experience, attachments have always been under debate among experts and users: those who find them useless and a bad practice, those who actively use them... and those who **"_it depends_"**. In any case, even though some custom solutions allowed to partially overcome the existing limitations – as suggested [here](https://sharepoint.stackexchange.com/questions/301096/conditional-formatting-if-list-item-has-attachment) and [here](https://sharepoint.stackexchange.com/questions/287575/clickable-href-with-the-attachments) – the (in)famous attachments column and its icon were basically the "**O**ut **O**f **T**he **B**ox" available feature to communicate if one or more files were added to an item list or not.
 
 <p align="center">
