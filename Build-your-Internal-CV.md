@@ -1,3 +1,5 @@
+**Note:** this tutorial was originally published in the Microsoft 365 Platform Community [repository](https://github.com/pnp/List-Formatting/tree/master/view-samples/internal-cv).
+
 ## Summary
 This tutorial will help you create a basic internal CV through JSON view formatting. Thanks to JSON formatting, it's possible to create a large custom card to be used as a form itself, by taking advantage of the [inline editing](https://learn.microsoft.com/sharepoint/dev/declarative-customization/formatting-advanced#inline-editing) feature. Let others know **more about you**, what you're good at, and what you're working on right now. Add projects, skills, and education history to your profile to help others find you when they're looking for people with a **certain expertise**.
 
