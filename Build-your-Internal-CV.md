@@ -1,5 +1,9 @@
 **Note:** this tutorial was originally published in the Microsoft 365 Platform Community [repository](https://github.com/pnp/List-Formatting/tree/master/view-samples/internal-cv).
 
+<p align="center">
+<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Back-Button.svg" width="15%" height="15%">
+</p>
+
 ## Summary
 This tutorial will help you create a basic internal CV through JSON view formatting. Thanks to JSON formatting, it's possible to create a large custom card to be used as a form itself, by taking advantage of the [inline editing](https://learn.microsoft.com/sharepoint/dev/declarative-customization/formatting-advanced#inline-editing) feature. Let others know **more about you**, what you're good at, and what you're working on right now. Add projects, skills, and education history to your profile to help others find you when they're looking for people with a **certain expertise**.
 
@@ -105,3 +109,11 @@ As explained in a tutorial made by [Reza Dorrani](https://www.youtube.com/watch?
 ## More info and details
 
 💡 You can find out more about the split operator in a [detailed article](https://michelcarlo.com/2022/09/10/two-approaches-to-replace-all-occurrences-of-a-value-in-a-string-using-sharepoint-list-formatting-replaceall-split-join/) written by [**Michel Mendes**](https://www.linkedin.com/in/michelcarlo) and an [amazing implementation](https://github.com/pnp/List-Formatting/tree/master/column-samples/number-zero-to-ten-rating) shared by [**Tetsuya Kawahara**](https://www.linkedin.com/in/tetsuya-kawahara-730498180).
+
+***
+
+<p align="center">
+<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Back-Button.svg" width="15%" height="15%"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Build-your-Internal-CV#summary"><img src="https://raw.githubusercontent.com/Fedes365/Microsoft-Lists-Hub/main/Top-Button.svg" width="15%" height="15%"></a>
+</p>
+<br>
+<br>
