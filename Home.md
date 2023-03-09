@@ -20,7 +20,7 @@
 </p>
 <br>
 <p align="center">
-<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Ford-or-Toyota%3F-A-Dependent-drop-down-men%C3%B9-with-Microsoft-Lists"><img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Internal-CV-Card.svg" width="25%" height="25%"></a>
+<a href="https://github.com/Fedes365/Microsoft-Lists-Templates/wiki/Build-your-Internal-CV"><img src="https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Internal-CV-Card.svg" width="25%" height="25%"></a>
 </p>
 <br>
 <br>
