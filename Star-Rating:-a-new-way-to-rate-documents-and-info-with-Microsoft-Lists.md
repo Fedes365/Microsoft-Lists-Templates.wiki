@@ -54,10 +54,13 @@ To achieve this result, you'll need the following columns:
 🔹 **DETAILS** column, which provides additional info about what rating has been submitted for a specific item.
 
 <br>
+
 If you also apply [this JSON](https://github.com/Fedes365/Stars-Rating/blob/main/List-Rating-View) to format the list view, this is the result you would get 👇
 <br>
+
 ![](https://github.com/Fedes365/Microsoft-Lists-Templates/blob/main/Stars%20Rating/List-View-Result.jpg)
-<br>
+
+
 ### ⚙️ Preparing the gallery view
 
 Given that setValue is supported in gallery view too, for each item displayed it's possible to let users submit their ratings by clicking on the star icons. Furthermore, each user will get a different message based on his/her personal rate. If an item has an average rate >= 4.8, then a special icon and "Top rated!" caption will appear. The special png icon used in this example is available on [Flaticon](https://www.flaticon.com/premium-icon/star_3899600) and I saved it in the main document library with star.png name (Shared Documents/star.png).
