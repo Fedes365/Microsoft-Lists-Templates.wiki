@@ -24,7 +24,7 @@ After adding this rating column, I immediately noticed 3 main issues: ❌no form
 If you just need a basic tool to rate files (e.g. documents downloaded from the Internet) and other items, a number column with 0 default value and JSON formatting may come in handy. Based on the star you click on, setValue action will update the RATING column shown above with a number from 1 to 5 and visually displaying 1 or more filled stars. If needed, the X close to the star icons will reset your rating to 0. Obviously, this is a very basic example, whose code is available [here](https://github.com/Fedes365/Stars-Rating/blob/main/Basic-Rating-Column).
 <br>
 <br>
-## ⭐ setValue in a 𝗴𝗮𝗹𝗹𝗲𝗿𝘆 𝘃𝗶𝗲𝘄 to get quick feedback from users
+## ⭐ setValue in a 𝗴𝗮𝗹𝗹𝗲𝗿𝘆 𝘃𝗶𝗲𝘄 to get a quick feedback from users
 
 A more advanced solution is a "rating system" made up of two different views: 1) a list view where a site owner can collect feedback data and 2) a gallery view where users can interact to submit their ratings. ⚠️The list view should display the items based on the Author column = [Me] [condition](https://support.microsoft.com/en-us/office/use-filtering-to-modify-a-sharepoint-view-3d8efc52-0808-4731-8f9b-3dfaeacea3d4) to prevent users from accidentally viewing and editing all data.
 <br>
